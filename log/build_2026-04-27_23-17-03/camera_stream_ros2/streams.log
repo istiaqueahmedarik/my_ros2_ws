@@ -1,0 +1,17 @@
+[6.087s] Invoking command in '/home/arik/ros2_ws/build/camera_stream_ros2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/camera_stream_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/camera_stream_ros2/build --no-deps symlink_data
+[7.911s] running develop
+[9.006s] running egg_info
+[9.125s] writing camera_stream_ros2.egg-info/PKG-INFO
+[9.126s] writing dependency_links to camera_stream_ros2.egg-info/dependency_links.txt
+[9.126s] writing entry points to camera_stream_ros2.egg-info/entry_points.txt
+[9.126s] writing requirements to camera_stream_ros2.egg-info/requires.txt
+[9.128s] writing top-level names to camera_stream_ros2.egg-info/top_level.txt
+[9.374s] reading manifest file 'camera_stream_ros2.egg-info/SOURCES.txt'
+[9.377s] writing manifest file 'camera_stream_ros2.egg-info/SOURCES.txt'
+[9.613s] running build_ext
+[9.614s] Creating /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera-stream-ros2.egg-link (link to .)
+[9.615s] Installing receiver script to /home/arik/ros2_ws/install/camera_stream_ros2/lib/camera_stream_ros2
+[9.616s] Installing streamer script to /home/arik/ros2_ws/install/camera_stream_ros2/lib/camera_stream_ros2
+[9.616s] 
+[9.617s] Installed /home/arik/ros2_ws/build/camera_stream_ros2
+[9.617s] running symlink_data

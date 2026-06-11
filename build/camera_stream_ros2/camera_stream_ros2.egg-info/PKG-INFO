@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: camera_stream_ros2
+Version: 1.0.0
+Summary: ROS2 multi-camera RTSP streaming package
+Maintainer: User
+Maintainer-email: user@example.com
+License: Apache-2.0
+Requires-Dist: setuptools

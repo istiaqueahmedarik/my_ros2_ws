@@ -1,0 +1,32 @@
+running develop
+Removing /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav-test.egg-link (link to .)
+running egg_info
+writing ../../build/nav_test/nav_test.egg-info/PKG-INFO
+writing dependency_links to ../../build/nav_test/nav_test.egg-info/dependency_links.txt
+writing entry points to ../../build/nav_test/nav_test.egg-info/entry_points.txt
+writing requirements to ../../build/nav_test/nav_test.egg-info/requires.txt
+writing top-level names to ../../build/nav_test/nav_test.egg-info/top_level.txt
+reading manifest file '../../build/nav_test/nav_test.egg-info/SOURCES.txt'
+writing manifest file '../../build/nav_test/nav_test.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/arik/ros2_ws/build/nav_test/build
+creating /home/arik/ros2_ws/build/nav_test/build/lib
+creating /home/arik/ros2_ws/build/nav_test/build/lib/nav_test
+copying nav_test/__init__.py -> /home/arik/ros2_ws/build/nav_test/build/lib/nav_test
+copying nav_test/nav_master.py -> /home/arik/ros2_ws/build/nav_test/build/lib/nav_test
+running install
+running install_lib
+creating /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav_test
+copying /home/arik/ros2_ws/build/nav_test/build/lib/nav_test/__init__.py -> /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav_test
+copying /home/arik/ros2_ws/build/nav_test/build/lib/nav_test/nav_master.py -> /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav_test
+byte-compiling /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav_test/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav_test/nav_master.py to nav_master.cpython-312.pyc
+running install_data
+copying resource/nav_test -> /home/arik/ros2_ws/install/nav_test/share/ament_index/resource_index/packages
+copying package.xml -> /home/arik/ros2_ws/install/nav_test/share/nav_test
+running install_egg_info
+Copying ../../build/nav_test/nav_test.egg-info to /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav_test-0.0.0-py3.12.egg-info
+running install_scripts
+Installing nav_master script to /home/arik/ros2_ws/install/nav_test/lib/nav_test
+writing list of installed files to '/home/arik/ros2_ws/build/nav_test/install.log'

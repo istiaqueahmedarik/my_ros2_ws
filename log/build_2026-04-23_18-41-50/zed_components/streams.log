@@ -1,0 +1,28 @@
+[0.117s] Invoking command in '/home/arik/ros2_ws/build/zed_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/zed_components
+[2.379s] -- Configuring incomplete, errors occurred!
+[2.382s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[2.382s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.382s]   CMake.
+[2.383s] 
+[2.383s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.383s]   to tell CMake that the project requires at least <min> but has been updated
+[2.383s]   to work with policies introduced by <max> or earlier.
+[2.383s] 
+[2.384s] [0m
+[2.384s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:79 (find_package):
+[2.384s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[2.384s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[2.384s]   set the policy and suppress this warning.
+[2.384s] 
+[2.385s] Call Stack (most recent call first):
+[2.385s]   CMakeLists.txt:84 (find_package)
+[2.385s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.385s] [0m
+[2.385s] [31mCMake Error at /home/arik/miniforge3/lib/python3.13/site-packages/cmake/data/share/cmake-4.1/Modules/FindCUDA.cmake:885 (message):
+[2.386s]   Specify CUDA_TOOLKIT_ROOT_DIR
+[2.387s] Call Stack (most recent call first):
+[2.387s]   /usr/local/zed/zed-config.cmake:79 (find_package)
+[2.387s]   CMakeLists.txt:84 (find_package)
+[2.387s] 
+[2.387s] [0m
+[3.016s] Invoked command in '/home/arik/ros2_ws/build/zed_components' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/zed_components

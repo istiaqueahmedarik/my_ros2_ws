@@ -1,0 +1,38 @@
+[6.380s] Invoking command in '/home/arik/ros2_ws/build/lerobot_ros2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/lerobot_ros2/build --no-deps symlink_data
+[8.316s] running develop
+[9.378s] running egg_info
+[9.378s] creating lerobot_ros2.egg-info
+[9.475s] writing lerobot_ros2.egg-info/PKG-INFO
+[9.479s] writing dependency_links to lerobot_ros2.egg-info/dependency_links.txt
+[9.479s] writing entry points to lerobot_ros2.egg-info/entry_points.txt
+[9.480s] writing requirements to lerobot_ros2.egg-info/requires.txt
+[9.480s] writing top-level names to lerobot_ros2.egg-info/top_level.txt
+[9.480s] writing manifest file 'lerobot_ros2.egg-info/SOURCES.txt'
+[9.681s] reading manifest file 'lerobot_ros2.egg-info/SOURCES.txt'
+[9.683s] writing manifest file 'lerobot_ros2.egg-info/SOURCES.txt'
+[9.982s] running build_ext
+[9.982s] Creating /home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot-ros2.egg-link (link to .)
+[9.984s] Installing lerobot_calibrate script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[9.985s] Installing lerobot_publisher script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[9.986s] Installing lerobot_visualizer script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[9.987s] 
+[9.988s] Installed /home/arik/ros2_ws/build/lerobot_ros2
+[9.988s] running symlink_data
+[9.989s] creating /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index
+[9.990s] creating /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index/resource_index
+[9.990s] creating /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index/resource_index/packages
+[9.991s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/resource/lerobot_ros2 -> /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index/resource_index/packages
+[9.991s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/package.xml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2
+[9.992s] creating /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/launch
+[9.992s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/launch/lerobot_publisher.launch.py -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/launch
+[9.992s] creating /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/config
+[9.993s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/config/rarm5_lerobot.yaml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/config
+[9.993s] creating /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.994s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/design.xacro -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.994s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/link_2.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.994s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/link_1.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.995s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/link_3.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.995s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/link_4.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.995s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/link_5.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[9.996s] symbolically linking /home/arik/ros2_ws/build/lerobot_ros2/urdf/base_link.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[10.101s] Invoked command in '/home/arik/ros2_ws/build/lerobot_ros2' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/lerobot_ros2/build --no-deps symlink_data

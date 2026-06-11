@@ -1,0 +1,191 @@
+# =============================================================================
+# cameras.yaml  –  camera_stream_ros2 configuration
+# =============================================================================
+#
+# Encoder backends reference
+# --------------------------
+#   mjpeg          Camera outputs MJPEG natively (fast, ~zero CPU).
+#                  Falls back to software transcode if camera is RAW only.
+#   h264_native    Camera outputs H.264 natively (Logitech C920 at 1080p).
+#   h264_software  Software x264enc.  Universal – any Linux x86/ARM.
+#   h264_v4l2m2m   V4L2 M2M hardware encoder.  Raspberry Pi 4/5, Rockchip,
+#                  AllWinner, NXP i.MX8, etc.
+#   h264_nvv4l2    NVIDIA nvv4l2h264enc.  Jetson Nano / NX / AGX / Orin.
+#
+# Discovery modes
+# ---------------
+#   broadcast   Send heartbeat to 255.255.255.255 – all hosts on LAN see it.
+#   unicast     Send heartbeat only to the listed receiver_ips.
+#               Use this when broadcast is blocked (e.g. managed switches).
+#
+# =============================================================================
+
+rtsp_server:
+  port: 8554                      # RTSP listening port (IANA standard)
+
+  discovery:
+    mode: broadcast               # broadcast | unicast
+    port: 5000                    # UDP heartbeat port
+
+    # ── unicast only ─────────────────────────────────────────────────────────
+    # Uncomment and fill in when mode: unicast
+    # receiver_ips:
+    #   - 192.168.1.101
+    #   - 192.168.1.102
+
+# =============================================================================
+# V4L2 Physical Cameras
+# =============================================================================
+cameras:
+
+  # ---------------------------------------------------------------------------
+  # Example 1 – Generic USB webcam, MJPEG native
+  # Streams at: rtsp://<host>:8554/front_cam        (high profile = default)
+  #             rtsp://<host>:8554/front_cam_medium
+  #             rtsp://<host>:8554/front_cam_low
+  # ---------------------------------------------------------------------------
+  - name: front_cam
+    device: /dev/video2           # use a by-id path for stability, e.g.:
+    # device: /dev/v4l/by-id/usb-046d_HD_Pro_Webcam_C920-video-index0
+    encoder: mjpeg
+
+    profiles:
+      high:
+        width:   1280
+        height:  720
+        fps:     30
+        quality: 90               # MJPEG quality 0-100
+
+      medium:
+        width:   640
+        height:  480
+        fps:     30
+        quality: 80
+
+      low:
+        width:   320
+        height:  240
+        fps:     15
+        quality: 70
+
+  # ---------------------------------------------------------------------------
+  # Example 2 – H.264 software encoding (universal, any x86/ARM Linux)
+  # Good for cameras that output raw YUV only.
+  # ---------------------------------------------------------------------------
+  # - name: side_cam
+  #   device: /dev/video2
+  #   encoder: h264_software
+  #   profiles:
+  #     high:
+  #       width:   1920
+  #       height:  1080
+  #       fps:     30
+  #       bitrate: 4000     # kbps
+  #       key_int_max: 30   # keyframe every N frames
+  #       speed: ultrafast  # x264 speed-preset
+  #     medium:
+  #       width:   1280
+  #       height:  720
+  #       fps:     30
+  #       bitrate: 2000
+  #     low:
+  #       width:   640
+  #       height:  480
+  #       fps:     15
+  #       bitrate: 800
+
+  # ---------------------------------------------------------------------------
+  # Example 3 – Raspberry Pi / Rockchip hardware encoder (V4L2 M2M)
+  # ---------------------------------------------------------------------------
+  # - name: rear_cam
+  #   device: /dev/video0
+  #   encoder: h264_v4l2m2m
+  #   profiles:
+  #     high:
+  #       width:   1920
+  #       height:  1080
+  #       fps:     30
+  #       bitrate: 6000
+  #     low:
+  #       width:   640
+  #       height:  480
+  #       fps:     30
+  #       bitrate: 1000
+
+  # ---------------------------------------------------------------------------
+  # Example 4 – NVIDIA Jetson Orin (nvv4l2h264enc)
+  # nvv4l2h264enc uses preset-level=1 (ultra-low latency mode on Orin).
+  # ---------------------------------------------------------------------------
+  # - name: jetson_cam
+  #   device: /dev/video0
+  #   encoder: h264_nvv4l2
+  #   profiles:
+  #     4k:
+  #       width:   3840
+  #       height:  2160
+  #       fps:     30
+  #       bitrate: 20000
+  #     1080p:
+  #       width:   1920
+  #       height:  1080
+  #       fps:     60
+  #       bitrate: 8000
+  #     720p:
+  #       width:   1280
+  #       height:  720
+  #       fps:     60
+  #       bitrate: 4000
+
+  # ---------------------------------------------------------------------------
+  # Example 5 – Camera that outputs H.264 natively (Logitech C920 @ 1080p)
+  # ---------------------------------------------------------------------------
+  # - name: logitech_c920
+  #   device: /dev/v4l/by-id/usb-046d_HD_Pro_Webcam_C920-video-index0
+  #   encoder: h264_native
+  #   profiles:
+  #     high:
+  #       width:   1920
+  #       height:  1080
+  #       fps:     30
+  #     medium:
+  #       width:   1280
+  #       height:  720
+  #       fps:     30
+
+# =============================================================================
+# ROS 2 Image Topic Sources
+# =============================================================================
+# Any sensor_msgs/Image or sensor_msgs/CompressedImage topic can be streamed.
+# Frames are pulled from the ROS callback, converted to BGR, resized if needed,
+# and fed into a GStreamer appsrc element.
+# =============================================================================
+ros_topics:
+
+  # ---------------------------------------------------------------------------
+  # Example – Thermal camera publishing sensor_msgs/Image
+  # Streams at: rtsp://<host>:8554/thermal
+  # ---------------------------------------------------------------------------
+  # - name: thermal
+  #   topic: /thermal_camera/image_raw
+  #   encoder: h264_software
+  #   compressed: false             # true = sensor_msgs/CompressedImage
+  #   profiles:
+  #     default:
+  #       width:   640
+  #       height:  480
+  #       fps:     15
+  #       bitrate: 1500
+
+  # ---------------------------------------------------------------------------
+  # Example – Depth camera colour stream (CompressedImage)
+  # ---------------------------------------------------------------------------
+  # - name: depth_color
+  #   topic: /camera/color/image_raw/compressed
+  #   encoder: mjpeg
+  #   compressed: true
+  #   profiles:
+  #     default:
+  #       width:   1280
+  #       height:  720
+  #       fps:     30
+  #       quality: 85

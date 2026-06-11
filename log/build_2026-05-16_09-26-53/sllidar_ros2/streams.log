@@ -1,0 +1,31 @@
+[0.042s] Invoking command in '/home/arik/ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/sllidar_ros2
+[0.758s] [0mCMake Deprecation Warning at CMakeLists.txt:4 (cmake_minimum_required):
+[0.758s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.758s]   CMake.
+[0.759s] 
+[0.759s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.759s]   to tell CMake that the project requires at least <min> but has been updated
+[0.760s]   to work with policies introduced by <max> or earlier.
+[0.760s] 
+[0.760s] [0m
+[0.819s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.959s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.032s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.395s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.464s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.545s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.633s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.004s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.013s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.540s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.049s] -- Found sensor_msgs: 5.3.7 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[4.417s] -- Found std_srvs: 5.3.7 (/opt/ros/jazzy/share/std_srvs/cmake)
+[5.470s] -- Configuring done (4.7s)
+[5.683s] -- Generating done (0.2s)
+[5.710s] -- Build files have been written to: /home/arik/ros2_ws/build/sllidar_ros2
+[7.025s] Invoked command in '/home/arik/ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/sllidar_ros2 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/sllidar_ros2
+[7.028s] Invoking command in '/home/arik/ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/sllidar_ros2 -- -j8 -l8
+[7.909s] [  5%] [1m[32mLinking CXX executable sllidar_client[0m
+[7.992s] [ 10%] [1m[32mLinking CXX executable sllidar_node[0m
+[9.044s] [ 95%] Built target sllidar_node
+[9.141s] [100%] Built target sllidar_client

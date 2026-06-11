@@ -1,0 +1,3 @@
+[console_scripts]
+receiver = camera_stream_ros2.nodes.receiver_node:main
+streamer = camera_stream_ros2.nodes.streamer_node:main

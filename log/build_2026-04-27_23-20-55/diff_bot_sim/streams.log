@@ -1,0 +1,30 @@
+[1.135s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[3.060s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[3.062s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim
+[3.571s] -- Install configuration: ""
+[3.572s] -- Execute custom install script
+[3.573s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/simulation.launch.py
+[3.576s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/spawn_obstacle.launch.py
+[3.576s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_params.yaml
+[3.577s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_view.rviz
+[3.577s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/urdf/diff_bot.urdf.xacro
+[3.577s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/worlds/nav_test_world.sdf
+[3.578s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_box/model.sdf
+[3.581s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_cylinder/model.sdf
+[3.582s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/lib/diff_bot_sim/spawn_obstacle.py
+[3.582s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/package_run_dependencies/diff_bot_sim
+[3.582s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/parent_prefix_path/diff_bot_sim
+[3.583s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.sh
+[3.583s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.dsv
+[3.583s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.sh
+[3.585s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.dsv
+[3.585s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.bash
+[3.585s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.sh
+[3.586s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.zsh
+[3.586s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.dsv
+[3.586s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.dsv
+[3.595s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/packages/diff_bot_sim
+[3.595s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig.cmake
+[3.596s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig-version.cmake
+[3.597s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.xml
+[3.602s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim

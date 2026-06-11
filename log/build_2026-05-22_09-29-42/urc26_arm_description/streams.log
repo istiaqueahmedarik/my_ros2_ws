@@ -1,0 +1,31 @@
+[0.036s] Invoking command in '/home/arik/ros2_ws/build/urc26_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/urc26_arm_description -- -j8 -l8
+[0.385s] Invoked command in '/home/arik/ros2_ws/build/urc26_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/urc26_arm_description -- -j8 -l8
+[0.388s] Invoking command in '/home/arik/ros2_ws/build/urc26_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/urc26_arm_description
+[0.586s] -- Install configuration: ""
+[0.587s] -- Execute custom install script
+[0.589s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/urdf/urc26_arm.urdf
+[0.590s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Actuator.STL
+[0.590s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Right_gripper.STL
+[0.590s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Roll_Link.STL
+[0.591s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Tube_1_Link.STL
+[0.591s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Tube_Link_2.STL
+[0.591s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/base_link.STL
+[0.592s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/left_gripper.STL
+[0.592s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/wrist.STL
+[0.593s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/launch/moveit_setup_assistant_safe.launch.py
+[0.594s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/ament_index/resource_index/package_run_dependencies/urc26_arm_description
+[0.594s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/ament_index/resource_index/parent_prefix_path/urc26_arm_description
+[0.595s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/ament_prefix_path.sh
+[0.596s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/ament_prefix_path.dsv
+[0.596s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/path.sh
+[0.596s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/path.dsv
+[0.597s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.bash
+[0.598s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.sh
+[0.598s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.zsh
+[0.599s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.dsv
+[0.599s] -- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.dsv
+[0.606s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/ament_index/resource_index/packages/urc26_arm_description
+[0.607s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/cmake/urc26_arm_descriptionConfig.cmake
+[0.608s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/cmake/urc26_arm_descriptionConfig-version.cmake
+[0.609s] -- Up-to-date symlink: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.xml
+[0.612s] Invoked command in '/home/arik/ros2_ws/build/urc26_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/urc26_arm_description

@@ -1,0 +1,27 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/urdf/urc26_arm.urdf
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Actuator.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Right_gripper.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Roll_Link.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Tube_1_Link.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/Tube_Link_2.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/base_link.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/left_gripper.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/meshes/wrist.STL
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/launch/moveit_setup_assistant_safe.launch.py
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/ament_index/resource_index/package_run_dependencies/urc26_arm_description
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/ament_index/resource_index/parent_prefix_path/urc26_arm_description
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/path.sh
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/environment/path.dsv
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.bash
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.sh
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.zsh
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/local_setup.dsv
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.dsv
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/ament_index/resource_index/packages/urc26_arm_description
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/cmake/urc26_arm_descriptionConfig.cmake
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/cmake/urc26_arm_descriptionConfig-version.cmake
+-- Symlinking: /home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.xml

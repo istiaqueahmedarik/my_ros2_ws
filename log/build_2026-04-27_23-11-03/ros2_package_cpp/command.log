@@ -1,0 +1,1 @@
+Invoking command in '/home/arik/ros2_ws/build/ros2_package_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/ros2_package_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_package_cpp

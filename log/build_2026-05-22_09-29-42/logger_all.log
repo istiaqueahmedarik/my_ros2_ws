@@ -1,0 +1,792 @@
+[0.134s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.134s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x73ea21280770>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73ea2125b920>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73ea2125b920>>, mixin_verb=('build',))
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.185s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.185s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/arik/ros2_ws'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.185s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy) by extension 'python_setup_py'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'ros'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extensions ['cmake', 'python']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'cmake'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'python'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extensions ['python_setup_py']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/meshes) by extension 'python_setup_py'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extensions ['ignore', 'ignore_ament_install']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'ignore'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'ignore_ament_install'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extensions ['colcon_pkg']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'ros'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extensions ['cmake', 'python']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'cmake'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'python'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extensions ['python_setup_py']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(dummy/urdf) by extension 'python_setup_py'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/arm_ik_service) by extension 'ros'
+[0.216s] DEBUG:colcon.colcon_core.package_identification:Package 'src/arm_ik_service' with type 'ros.ament_cmake' and name 'arm_ik_service'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extensions ['ignore', 'ignore_ament_install']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extension 'ignore'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extension 'ignore_ament_install'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extensions ['colcon_pkg']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extension 'colcon_pkg'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extensions ['colcon_meta']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extension 'colcon_meta'
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extensions ['ros']
+[0.216s] Level 1:colcon.colcon_core.package_identification:_identify(src/autonomous_control) by extension 'ros'
+[0.217s] DEBUG:colcon.colcon_core.package_identification:Package 'src/autonomous_control' with type 'ros.ament_python' and name 'autonomous_control'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/build) ignored
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extension 'ignore'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extension 'ignore_ament_install'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extensions ['colcon_pkg']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extension 'colcon_pkg'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extensions ['colcon_meta']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extension 'colcon_meta'
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extensions ['ros']
+[0.217s] Level 1:colcon.colcon_core.package_identification:_identify(src/camera_stream_ros2) by extension 'ros'
+[0.218s] DEBUG:colcon.colcon_core.package_identification:Package 'src/camera_stream_ros2' with type 'ros.ament_python' and name 'camera_stream_ros2'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extensions ['ignore', 'ignore_ament_install']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extension 'ignore'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extension 'ignore_ament_install'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extensions ['colcon_pkg']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extension 'colcon_pkg'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extensions ['colcon_meta']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extension 'colcon_meta'
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extensions ['ros']
+[0.218s] Level 1:colcon.colcon_core.package_identification:_identify(src/diff_bot_sim) by extension 'ros'
+[0.219s] DEBUG:colcon.colcon_core.package_identification:Package 'src/diff_bot_sim' with type 'ros.ament_cmake' and name 'diff_bot_sim'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'ignore'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'ignore_ament_install'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extensions ['colcon_pkg']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'colcon_pkg'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extensions ['colcon_meta']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'colcon_meta'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extensions ['ros']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'ros'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extensions ['cmake', 'python']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'cmake'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'python'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extensions ['python_setup_py']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_manager) by extension 'python_setup_py'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extensions ['ignore', 'ignore_ament_install']
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) by extension 'ignore'
+[0.219s] Level 1:colcon.colcon_core.package_identification:_identify(src/install) ignored
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extensions ['ignore', 'ignore_ament_install']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extension 'ignore'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extension 'ignore_ament_install'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extensions ['colcon_pkg']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extension 'colcon_pkg'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extensions ['colcon_meta']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extension 'colcon_meta'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extensions ['ros']
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(src/joystick_udp) by extension 'ros'
+[0.221s] DEBUG:colcon.colcon_core.package_identification:Package 'src/joystick_udp' with type 'ros.ament_python' and name 'joystick_udp'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extension 'ignore_ament_install'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extensions ['colcon_pkg']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extension 'colcon_pkg'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extensions ['colcon_meta']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extension 'colcon_meta'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extensions ['ros']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(src/lerobot_ros2) by extension 'ros'
+[0.221s] DEBUG:colcon.colcon_core.package_identification:Package 'src/lerobot_ros2' with type 'ros.ament_python' and name 'lerobot_ros2'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extension 'ignore_ament_install'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extensions ['colcon_pkg']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extension 'colcon_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extensions ['colcon_meta']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extension 'colcon_meta'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extensions ['ros']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(src/livox_laser_simulation_ros2) by extension 'ros'
+[0.223s] DEBUG:colcon.colcon_core.package_identification:Package 'src/livox_laser_simulation_ros2' with type 'ros.ament_cmake' and name 'ros2_livox_simulation'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/log) ignored
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(src/nav_test) by extension 'ros'
+[0.223s] DEBUG:colcon.colcon_core.package_identification:Package 'src/nav_test' with type 'ros.ament_python' and name 'nav_test'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_package_cpp) by extension 'ros'
+[0.224s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_package_cpp' with type 'ros.ament_cmake' and name 'ros2_package_cpp'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[0.225s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extension 'ignore'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extension 'ignore_ament_install'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extensions ['colcon_pkg']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extension 'colcon_pkg'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extensions ['colcon_meta']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extension 'colcon_meta'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extensions ['ros']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/urc26_arm_description) by extension 'ros'
+[0.226s] DEBUG:colcon.colcon_core.package_identification:Package 'src/urc26_arm_description' with type 'ros.ament_cmake' and name 'urc26_arm_description'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extensions ['ignore', 'ignore_ament_install']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extension 'ignore'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extension 'ignore_ament_install'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extensions ['colcon_pkg']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolo_object_detection) by extension 'ros'
+[0.227s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yolo_object_detection' with type 'ros.ament_python' and name 'yolo_object_detection'
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.249s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.253s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 12 installed packages in /home/arik/ros2_ws/install
+[0.255s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 449 installed packages in /opt/ros/jazzy
+[0.256s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'cmake_target' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'cmake_clean_cache' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'cmake_clean_first' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'cmake_force_configure' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'ament_cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'catkin_cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'arm_ik_service' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.314s] DEBUG:colcon.colcon_core.verb:Building package 'arm_ik_service' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/arm_ik_service', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/arm_ik_service', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/arm_ik_service', 'symlink_install': False, 'test_result_base': None}
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'cmake_target' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'cmake_clean_cache' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'cmake_clean_first' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'cmake_force_configure' from command line to 'False'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'ament_cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'catkin_cmake_args' from command line to 'None'
+[0.314s] Level 5:colcon.colcon_core.verb:set package 'autonomous_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.315s] DEBUG:colcon.colcon_core.verb:Building package 'autonomous_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/autonomous_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/autonomous_control', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/autonomous_control', 'symlink_install': False, 'test_result_base': None}
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'cmake_target' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'camera_stream_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.315s] DEBUG:colcon.colcon_core.verb:Building package 'camera_stream_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/camera_stream_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/camera_stream_ros2', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/camera_stream_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'cmake_target' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'cmake_clean_cache' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'cmake_clean_first' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'cmake_force_configure' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'ament_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'catkin_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'diff_bot_sim' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.315s] DEBUG:colcon.colcon_core.verb:Building package 'diff_bot_sim' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/diff_bot_sim', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/diff_bot_sim', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/diff_bot_sim', 'symlink_install': False, 'test_result_base': None}
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'cmake_target' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'cmake_clean_first' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'cmake_force_configure' from command line to 'False'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'ament_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.315s] Level 5:colcon.colcon_core.verb:set package 'joystick_udp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.315s] DEBUG:colcon.colcon_core.verb:Building package 'joystick_udp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/joystick_udp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/joystick_udp', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/joystick_udp', 'symlink_install': False, 'test_result_base': None}
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'cmake_target' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'lerobot_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.316s] DEBUG:colcon.colcon_core.verb:Building package 'lerobot_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/lerobot_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/lerobot_ros2', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/lerobot_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'cmake_target' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'cmake_clean_cache' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'cmake_clean_first' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'cmake_force_configure' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'ament_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'catkin_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'nav_test' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.316s] DEBUG:colcon.colcon_core.verb:Building package 'nav_test' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/nav_test', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/nav_test', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/nav_test', 'symlink_install': False, 'test_result_base': None}
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_target' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_clean_first' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'cmake_force_configure' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'ament_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_livox_simulation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.316s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_livox_simulation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/ros2_livox_simulation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/ros2_livox_simulation', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/livox_laser_simulation_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'cmake_target' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'ros2_package_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_package_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/ros2_package_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/ros2_package_cpp', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/ros2_package_cpp', 'symlink_install': False, 'test_result_base': None}
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'sllidar_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/sllidar_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/sllidar_ros2', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/sllidar_ros2', 'symlink_install': False, 'test_result_base': None}
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'urc26_arm_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'urc26_arm_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/urc26_arm_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/urc26_arm_description', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/urc26_arm_description', 'symlink_install': False, 'test_result_base': None}
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'yolo_object_detection' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'yolo_object_detection' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/arik/ros2_ws/build/yolo_object_detection', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/arik/ros2_ws/install/yolo_object_detection', 'merge_install': False, 'path': '/home/arik/ros2_ws/src/yolo_object_detection', 'symlink_install': False, 'test_result_base': None}
+[0.317s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.318s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.318s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arik/ros2_ws/src/arm_ik_service' with build type 'ament_cmake'
+[0.319s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arik/ros2_ws/src/arm_ik_service'
+[0.323s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.323s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.323s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.328s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arik/ros2_ws/src/autonomous_control' with build type 'ament_python'
+[0.328s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonomous_control', 'ament_prefix_path')
+[0.328s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/hook/ament_prefix_path.ps1'
+[0.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/hook/ament_prefix_path.dsv'
+[0.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/hook/ament_prefix_path.sh'
+[0.330s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.330s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.333s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arik/ros2_ws/src/camera_stream_ros2' with build type 'ament_python'
+[0.334s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_stream_ros2', 'ament_prefix_path')
+[0.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/hook/ament_prefix_path.ps1'
+[0.334s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/hook/ament_prefix_path.dsv'
+[0.335s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/hook/ament_prefix_path.sh'
+[0.335s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.335s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.339s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arik/ros2_ws/src/diff_bot_sim' with build type 'ament_cmake'
+[0.339s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arik/ros2_ws/src/diff_bot_sim'
+[0.340s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.340s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.344s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arik/ros2_ws/src/joystick_udp' with build type 'ament_python'
+[0.344s] Level 1:colcon.colcon_core.shell:create_environment_hook('joystick_udp', 'ament_prefix_path')
+[0.344s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/hook/ament_prefix_path.ps1'
+[0.345s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/hook/ament_prefix_path.dsv'
+[0.345s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/hook/ament_prefix_path.sh'
+[0.345s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.345s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.349s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arik/ros2_ws/src/lerobot_ros2' with build type 'ament_python'
+[0.349s] Level 1:colcon.colcon_core.shell:create_environment_hook('lerobot_ros2', 'ament_prefix_path')
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/hook/ament_prefix_path.ps1'
+[0.350s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/hook/ament_prefix_path.dsv'
+[0.351s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/hook/ament_prefix_path.sh'
+[0.351s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.351s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.355s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arik/ros2_ws/src/nav_test' with build type 'ament_python'
+[0.356s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav_test', 'ament_prefix_path')
+[0.356s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/nav_test/share/nav_test/hook/ament_prefix_path.ps1'
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/nav_test/share/nav_test/hook/ament_prefix_path.dsv'
+[0.357s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/nav_test/share/nav_test/hook/ament_prefix_path.sh'
+[0.358s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.358s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.361s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arik/ros2_ws/src/livox_laser_simulation_ros2' with build type 'ament_cmake'
+[0.362s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arik/ros2_ws/src/livox_laser_simulation_ros2'
+[0.362s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.362s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.370s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/arm_ik_service -- -j8 -l8
+[0.587s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arik/ros2_ws/src/autonomous_control'
+[0.587s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.587s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.796s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arik/ros2_ws/src/camera_stream_ros2'
+[0.796s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.796s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.801s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[1.014s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arik/ros2_ws/src/joystick_udp'
+[1.014s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.014s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.234s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arik/ros2_ws/src/lerobot_ros2'
+[1.234s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.234s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.446s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arik/ros2_ws/src/nav_test'
+[1.446s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.446s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.452s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/arm_ik_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/arm_ik_service -- -j8 -l8
+[1.543s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/arm_ik_service
+[1.544s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[1.545s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim
+[1.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation
+[1.725s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_ik_service)
+[1.727s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/arm_ik_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/arm_ik_service
+[1.738s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service' for CMake module files
+[1.739s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service' for CMake config files
+[1.741s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_ik_service', 'cmake_prefix_path')
+[1.741s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/hook/cmake_prefix_path.ps1'
+[1.742s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/hook/cmake_prefix_path.dsv'
+[1.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/hook/cmake_prefix_path.sh'
+[1.743s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/bin'
+[1.743s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/lib/pkgconfig/arm_ik_service.pc'
+[1.743s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/lib/python3.12/site-packages'
+[1.744s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/bin'
+[1.744s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.ps1'
+[1.745s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.dsv'
+[1.746s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.sh'
+[1.747s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.bash'
+[1.748s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.zsh'
+[1.748s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/arm_ik_service/share/colcon-core/packages/arm_ik_service)
+[1.749s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(arm_ik_service)
+[1.750s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service' for CMake module files
+[1.750s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service' for CMake config files
+[1.750s] Level 1:colcon.colcon_core.shell:create_environment_hook('arm_ik_service', 'cmake_prefix_path')
+[1.751s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/hook/cmake_prefix_path.ps1'
+[1.751s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/hook/cmake_prefix_path.dsv'
+[1.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/hook/cmake_prefix_path.sh'
+[1.752s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/bin'
+[1.752s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/lib/pkgconfig/arm_ik_service.pc'
+[1.752s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/lib/python3.12/site-packages'
+[1.753s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/arm_ik_service/bin'
+[1.753s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.ps1'
+[1.754s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.dsv'
+[1.754s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.sh'
+[1.755s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.bash'
+[1.755s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.zsh'
+[1.756s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/arm_ik_service/share/colcon-core/packages/arm_ik_service)
+[1.757s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arik/ros2_ws/src/ros2_package_cpp' with build type 'ament_cmake'
+[1.757s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arik/ros2_ws/src/ros2_package_cpp'
+[1.757s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.757s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.767s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(diff_bot_sim)
+[1.767s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim' for CMake module files
+[1.768s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim
+[1.769s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim' for CMake config files
+[1.770s] Level 1:colcon.colcon_core.shell:create_environment_hook('diff_bot_sim', 'cmake_prefix_path')
+[1.770s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/hook/cmake_prefix_path.ps1'
+[1.770s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/hook/cmake_prefix_path.dsv'
+[1.771s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/hook/cmake_prefix_path.sh'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/lib'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/bin'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/lib/pkgconfig/diff_bot_sim.pc'
+[1.772s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/lib/python3.12/site-packages'
+[1.773s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/bin'
+[1.773s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.ps1'
+[1.773s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.dsv'
+[1.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.sh'
+[1.774s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.bash'
+[1.775s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.zsh'
+[1.775s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/diff_bot_sim/share/colcon-core/packages/diff_bot_sim)
+[1.776s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(diff_bot_sim)
+[1.777s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim' for CMake module files
+[1.777s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim' for CMake config files
+[1.778s] Level 1:colcon.colcon_core.shell:create_environment_hook('diff_bot_sim', 'cmake_prefix_path')
+[1.778s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/hook/cmake_prefix_path.ps1'
+[1.778s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/hook/cmake_prefix_path.dsv'
+[1.779s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/hook/cmake_prefix_path.sh'
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/lib'
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/bin'
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/lib/pkgconfig/diff_bot_sim.pc'
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/lib/python3.12/site-packages'
+[1.780s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/diff_bot_sim/bin'
+[1.781s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.ps1'
+[1.782s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.dsv'
+[1.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.sh'
+[1.782s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.bash'
+[1.783s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.zsh'
+[1.783s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/diff_bot_sim/share/colcon-core/packages/diff_bot_sim)
+[1.784s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arik/ros2_ws/src/sllidar_ros2' with build type 'ament_cmake'
+[1.784s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arik/ros2_ws/src/sllidar_ros2'
+[1.785s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.785s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.799s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/ros2_package_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/ros2_package_cpp -- -j8 -l8
+[1.805s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/sllidar_ros2 -- -j8 -l8
+[2.329s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/ros2_package_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/ros2_package_cpp -- -j8 -l8
+[2.331s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/ros2_package_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/ros2_package_cpp
+[2.334s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/sllidar_ros2 -- -j8 -l8
+[2.336s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/sllidar_ros2
+[2.484s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_package_cpp)
+[2.485s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/ros2_package_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/ros2_package_cpp
+[2.485s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp' for CMake module files
+[2.487s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp' for CMake config files
+[2.487s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_package_cpp', 'cmake_prefix_path')
+[2.488s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/hook/cmake_prefix_path.ps1'
+[2.489s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/hook/cmake_prefix_path.dsv'
+[2.489s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/hook/cmake_prefix_path.sh'
+[2.489s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/lib'
+[2.489s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/bin'
+[2.489s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/lib/pkgconfig/ros2_package_cpp.pc'
+[2.490s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/lib/python3.12/site-packages'
+[2.490s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/bin'
+[2.490s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.ps1'
+[2.491s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.dsv'
+[2.491s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.sh'
+[2.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.bash'
+[2.492s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.zsh'
+[2.493s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/ros2_package_cpp/share/colcon-core/packages/ros2_package_cpp)
+[2.493s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_package_cpp)
+[2.494s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp' for CMake module files
+[2.494s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp' for CMake config files
+[2.494s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_package_cpp', 'cmake_prefix_path')
+[2.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/hook/cmake_prefix_path.ps1'
+[2.495s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/hook/cmake_prefix_path.dsv'
+[2.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/hook/cmake_prefix_path.sh'
+[2.496s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/lib'
+[2.496s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/bin'
+[2.496s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/lib/pkgconfig/ros2_package_cpp.pc'
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/lib/python3.12/site-packages'
+[2.497s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_package_cpp/bin'
+[2.497s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.ps1'
+[2.498s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.dsv'
+[2.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.sh'
+[2.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.bash'
+[2.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.zsh'
+[2.500s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/ros2_package_cpp/share/colcon-core/packages/ros2_package_cpp)
+[2.500s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/arik/ros2_ws/src/urc26_arm_description' with build type 'ament_cmake'
+[2.500s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/arik/ros2_ws/src/urc26_arm_description'
+[2.500s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.500s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.507s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[2.507s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/sllidar_ros2
+[2.507s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2' for CMake module files
+[2.508s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2' for CMake config files
+[2.509s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[2.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[2.510s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[2.510s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[2.511s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/lib'
+[2.511s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/bin'
+[2.511s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[2.511s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/lib/python3.12/site-packages'
+[2.512s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/bin'
+[2.512s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[2.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[2.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[2.514s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[2.515s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[2.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[2.515s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2' for CMake module files
+[2.516s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2' for CMake config files
+[2.517s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[2.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[2.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[2.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/lib'
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/bin'
+[2.519s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[2.520s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/lib/python3.12/site-packages'
+[2.520s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/sllidar_ros2/bin'
+[2.521s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[2.522s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[2.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[2.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[2.524s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[2.525s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[2.526s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/arik/ros2_ws/src/yolo_object_detection' with build type 'ament_python'
+[2.526s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolo_object_detection', 'ament_prefix_path')
+[2.526s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/yolo_object_detection/share/yolo_object_detection/hook/ament_prefix_path.ps1'
+[2.527s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/yolo_object_detection/share/yolo_object_detection/hook/ament_prefix_path.dsv'
+[2.528s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/yolo_object_detection/share/yolo_object_detection/hook/ament_prefix_path.sh'
+[2.528s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.529s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.540s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/urc26_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/urc26_arm_description -- -j8 -l8
+[2.881s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/arik/ros2_ws/src/yolo_object_detection'
+[2.881s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.881s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.888s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/urc26_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/urc26_arm_description -- -j8 -l8
+[2.891s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/build/urc26_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/urc26_arm_description
+[3.114s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(urc26_arm_description)
+[3.115s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description' for CMake module files
+[3.115s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/urc26_arm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/urc26_arm_description
+[3.117s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description' for CMake config files
+[3.118s] Level 1:colcon.colcon_core.shell:create_environment_hook('urc26_arm_description', 'cmake_prefix_path')
+[3.119s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/hook/cmake_prefix_path.ps1'
+[3.120s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/hook/cmake_prefix_path.dsv'
+[3.121s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/hook/cmake_prefix_path.sh'
+[3.122s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/bin'
+[3.122s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/lib/pkgconfig/urc26_arm_description.pc'
+[3.122s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/lib/python3.12/site-packages'
+[3.123s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/bin'
+[3.123s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.ps1'
+[3.124s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.dsv'
+[3.125s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.sh'
+[3.125s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.bash'
+[3.125s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.zsh'
+[3.126s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/urc26_arm_description/share/colcon-core/packages/urc26_arm_description)
+[3.126s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(urc26_arm_description)
+[3.127s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description' for CMake module files
+[3.128s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description' for CMake config files
+[3.128s] Level 1:colcon.colcon_core.shell:create_environment_hook('urc26_arm_description', 'cmake_prefix_path')
+[3.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/hook/cmake_prefix_path.ps1'
+[3.129s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/hook/cmake_prefix_path.dsv'
+[3.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/hook/cmake_prefix_path.sh'
+[3.131s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/bin'
+[3.131s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/lib/pkgconfig/urc26_arm_description.pc'
+[3.132s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/lib/python3.12/site-packages'
+[3.132s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/urc26_arm_description/bin'
+[3.133s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.ps1'
+[3.133s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.dsv'
+[3.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.sh'
+[3.134s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.bash'
+[3.135s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/urc26_arm_description/share/urc26_arm_description/package.zsh'
+[3.135s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/urc26_arm_description/share/colcon-core/packages/urc26_arm_description)
+[3.140s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/src/camera_stream_ros2': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/camera_stream_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_stream_ros2 build --build-base /home/arik/ros2_ws/build/camera_stream_ros2/build install --record /home/arik/ros2_ws/build/camera_stream_ros2/install.log --single-version-externally-managed install_data
+[3.142s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/src/autonomous_control': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_control build --build-base /home/arik/ros2_ws/build/autonomous_control/build install --record /home/arik/ros2_ws/build/autonomous_control/install.log --single-version-externally-managed install_data
+[3.144s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/src/joystick_udp': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/joystick_udp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/joystick_udp build --build-base /home/arik/ros2_ws/build/joystick_udp/build install --record /home/arik/ros2_ws/build/joystick_udp/install.log --single-version-externally-managed install_data
+[3.154s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/src/lerobot_ros2': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lerobot_ros2 build --build-base /home/arik/ros2_ws/build/lerobot_ros2/build install --record /home/arik/ros2_ws/build/lerobot_ros2/install.log --single-version-externally-managed install_data
+[3.176s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/src/nav_test': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/nav_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nav_test build --build-base /home/arik/ros2_ws/build/nav_test/build install --record /home/arik/ros2_ws/build/nav_test/install.log --single-version-externally-managed install_data
+[4.118s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/arik/ros2_ws/src/yolo_object_detection': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/yolo_object_detection/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/yolo_object_detection/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolo_object_detection build --build-base /home/arik/ros2_ws/build/yolo_object_detection/build install --record /home/arik/ros2_ws/build/yolo_object_detection/install.log --single-version-externally-managed install_data
+[4.135s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2' for CMake module files
+[4.136s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/src/camera_stream_ros2' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/camera_stream_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/camera_stream_ros2 build --build-base /home/arik/ros2_ws/build/camera_stream_ros2/build install --record /home/arik/ros2_ws/build/camera_stream_ros2/install.log --single-version-externally-managed install_data
+[4.140s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2' for CMake config files
+[4.143s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2/lib'
+[4.143s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2/bin'
+[4.144s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2/lib/pkgconfig/camera_stream_ros2.pc'
+[4.145s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages'
+[4.146s] Level 1:colcon.colcon_core.shell:create_environment_hook('camera_stream_ros2', 'pythonpath')
+[4.146s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/hook/pythonpath.ps1'
+[4.149s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/hook/pythonpath.dsv'
+[4.150s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/hook/pythonpath.sh'
+[4.151s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/camera_stream_ros2/bin'
+[4.151s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(camera_stream_ros2)
+[4.152s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/package.ps1'
+[4.153s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/package.dsv'
+[4.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/package.sh'
+[4.154s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/package.bash'
+[4.155s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/package.zsh'
+[4.155s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/camera_stream_ros2/share/colcon-core/packages/camera_stream_ros2)
+[4.186s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control' for CMake module files
+[4.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/src/autonomous_control' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_control build --build-base /home/arik/ros2_ws/build/autonomous_control/build install --record /home/arik/ros2_ws/build/autonomous_control/install.log --single-version-externally-managed install_data
+[4.188s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control' for CMake config files
+[4.190s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control/lib'
+[4.190s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control/bin'
+[4.190s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control/lib/pkgconfig/autonomous_control.pc'
+[4.190s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages'
+[4.190s] Level 1:colcon.colcon_core.shell:create_environment_hook('autonomous_control', 'pythonpath')
+[4.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/hook/pythonpath.ps1'
+[4.191s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/hook/pythonpath.dsv'
+[4.192s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/hook/pythonpath.sh'
+[4.193s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/autonomous_control/bin'
+[4.193s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(autonomous_control)
+[4.193s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/package.ps1'
+[4.194s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/package.dsv'
+[4.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/package.sh'
+[4.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/package.bash'
+[4.196s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/package.zsh'
+[4.196s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/autonomous_control/share/colcon-core/packages/autonomous_control)
+[4.198s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp' for CMake module files
+[4.200s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/src/joystick_udp' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/joystick_udp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/joystick_udp build --build-base /home/arik/ros2_ws/build/joystick_udp/build install --record /home/arik/ros2_ws/build/joystick_udp/install.log --single-version-externally-managed install_data
+[4.200s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp' for CMake config files
+[4.202s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp/lib'
+[4.202s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp/bin'
+[4.202s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp/lib/pkgconfig/joystick_udp.pc'
+[4.203s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages'
+[4.203s] Level 1:colcon.colcon_core.shell:create_environment_hook('joystick_udp', 'pythonpath')
+[4.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/hook/pythonpath.ps1'
+[4.205s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/hook/pythonpath.dsv'
+[4.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/hook/pythonpath.sh'
+[4.207s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/joystick_udp/bin'
+[4.207s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(joystick_udp)
+[4.207s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/package.ps1'
+[4.208s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/package.dsv'
+[4.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/package.sh'
+[4.208s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/package.bash'
+[4.209s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/package.zsh'
+[4.209s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/joystick_udp/share/colcon-core/packages/joystick_udp)
+[4.211s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2' for CMake module files
+[4.212s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/src/lerobot_ros2' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lerobot_ros2 build --build-base /home/arik/ros2_ws/build/lerobot_ros2/build install --record /home/arik/ros2_ws/build/lerobot_ros2/install.log --single-version-externally-managed install_data
+[4.213s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2' for CMake config files
+[4.215s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2/lib'
+[4.215s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2/bin'
+[4.215s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2/lib/pkgconfig/lerobot_ros2.pc'
+[4.215s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages'
+[4.215s] Level 1:colcon.colcon_core.shell:create_environment_hook('lerobot_ros2', 'pythonpath')
+[4.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/hook/pythonpath.ps1'
+[4.216s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/hook/pythonpath.dsv'
+[4.216s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/hook/pythonpath.sh'
+[4.217s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/lerobot_ros2/bin'
+[4.217s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lerobot_ros2)
+[4.217s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/package.ps1'
+[4.218s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/package.dsv'
+[4.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/package.sh'
+[4.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/package.bash'
+[4.219s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/package.zsh'
+[4.220s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/lerobot_ros2/share/colcon-core/packages/lerobot_ros2)
+[4.221s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test' for CMake module files
+[4.222s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test' for CMake config files
+[4.223s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/src/nav_test' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/nav_test/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/nav_test build --build-base /home/arik/ros2_ws/build/nav_test/build install --record /home/arik/ros2_ws/build/nav_test/install.log --single-version-externally-managed install_data
+[4.224s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test/lib'
+[4.224s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test/bin'
+[4.224s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test/lib/pkgconfig/nav_test.pc'
+[4.225s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages'
+[4.225s] Level 1:colcon.colcon_core.shell:create_environment_hook('nav_test', 'pythonpath')
+[4.225s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/nav_test/share/nav_test/hook/pythonpath.ps1'
+[4.226s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/arik/ros2_ws/install/nav_test/share/nav_test/hook/pythonpath.dsv'
+[4.226s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/arik/ros2_ws/install/nav_test/share/nav_test/hook/pythonpath.sh'
+[4.227s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/nav_test/bin'
+[4.227s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(nav_test)
+[4.228s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/nav_test/share/nav_test/package.ps1'
+[4.229s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/nav_test/share/nav_test/package.dsv'
+[4.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/nav_test/share/nav_test/package.sh'
+[4.230s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/nav_test/share/nav_test/package.bash'
+[4.231s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/nav_test/share/nav_test/package.zsh'
+[4.232s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/nav_test/share/colcon-core/packages/nav_test)
+[4.281s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/arik/ros2_ws/build/ros2_livox_simulation' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation
+[4.387s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_livox_simulation)
+[4.388s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_livox_simulation' for CMake module files
+[4.389s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_livox_simulation' for CMake config files
+[4.389s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_livox_simulation/bin'
+[4.389s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_livox_simulation/lib/pkgconfig/ros2_livox_simulation.pc'
+[4.389s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_livox_simulation/lib/python3.12/site-packages'
+[4.390s] Level 1:colcon.colcon_core.environment:checking '/home/arik/ros2_ws/install/ros2_livox_simulation/bin'
+[4.390s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.ps1'
+[4.390s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/arik/ros2_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.dsv'
+[4.390s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.sh'
+[4.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.bash'
+[4.391s] INFO:colcon.colcon_core.shell:Creating package script '/home/arik/ros2_ws/install/ros2_livox_simulation/share/ros2_livox_simulation/package.zsh'
+[4.391s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/arik/ros2_ws/install/ros2_livox_simulation/share/colcon-core/packages/ros2_livox_simulation)
+[4.862s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.862s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.862s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '1'
+[4.862s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.871s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.871s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.871s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.886s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.887s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arik/ros2_ws/install/local_setup.ps1'
+[4.888s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arik/ros2_ws/install/_local_setup_util_ps1.py'
+[4.890s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arik/ros2_ws/install/setup.ps1'
+[4.892s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arik/ros2_ws/install/local_setup.sh'
+[4.893s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/arik/ros2_ws/install/_local_setup_util_sh.py'
+[4.894s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arik/ros2_ws/install/setup.sh'
+[4.896s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arik/ros2_ws/install/local_setup.bash'
+[4.896s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arik/ros2_ws/install/setup.bash'
+[4.898s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/arik/ros2_ws/install/local_setup.zsh'
+[4.898s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/arik/ros2_ws/install/setup.zsh'

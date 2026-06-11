@@ -1,0 +1,9 @@
+[0.039s] Invoking command in '/home/arik/ros2_ws/build/ros2_package_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/ros2_package_cpp -- -j8 -l8
+[0.609s] [ 33%] [32mBuilding CXX object CMakeFiles/motor_bridge_1.dir/src/teensy_serial_backend.cpp.o[0m
+[0.616s] [ 66%] [32mBuilding CXX object CMakeFiles/motor_bridge_1.dir/src/motor_bridge_1.cpp.o[0m
+[8.060s] [01m[K/home/arik/ros2_ws/src/ros2_package_cpp/src/motor_bridge_1.cpp:[m[K In member function ‘[01m[Kvoid MotorBridge::[01;32m[Klistener_callback[m[K(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[8.060s] [01m[K/home/arik/ros2_ws/src/ros2_package_cpp/src/motor_bridge_1.cpp:25:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kwheel_radius[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[8.061s]    25 |         double [01;35m[Kwheel_radius[m[K = 0.30; // meters
+[8.061s]       |                [01;35m[K^~~~~~~~~~~~[m[K
+[18.731s] [100%] [1m[32mLinking CXX executable motor_bridge_1[0m
+[19.366s] [100%] Built target motor_bridge_1

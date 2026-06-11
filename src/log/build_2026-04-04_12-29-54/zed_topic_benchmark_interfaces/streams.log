@@ -1,0 +1,42 @@
+[0.041s] Invoking command in '/home/arik/ros2_ws/src/build/zed_topic_benchmark_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_interfaces -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/zed_topic_benchmark_interfaces
+[0.908s] -- The C compiler identification is GNU 13.3.0
+[0.908s] -- The CXX compiler identification is GNU 13.3.0
+[0.908s] -- Detecting C compiler ABI info
+[0.908s] -- Detecting C compiler ABI info - done
+[0.908s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.908s] -- Detecting C compile features
+[0.908s] -- Detecting C compile features - done
+[0.909s] -- Detecting CXX compiler ABI info
+[0.909s] -- Detecting CXX compiler ABI info - done
+[0.909s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.909s] -- Detecting CXX compile features
+[0.909s] -- Detecting CXX compile features - done
+[0.909s] -- Found ament_cmake_auto: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+[0.909s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter
+[0.909s] -- Configuring incomplete, errors occurred!
+[0.909s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.909s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.909s]   CMake.
+[0.909s] 
+[0.910s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.910s]   to tell CMake that the project requires at least <min> but has been updated
+[0.910s]   to work with policies introduced by <max> or earlier.
+[0.910s] 
+[0.910s] [0m
+[0.910s] Traceback (most recent call last):
+[0.910s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[0.910s]     from catkin_pkg.package import parse_package_string
+[0.910s] ModuleNotFoundError: No module named 'catkin_pkg'
+[0.910s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[0.910s]   execute_process(/home/arik/miniforge3/bin/python3
+[0.910s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[0.911s]   /home/arik/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_interfaces/package.xml
+[0.911s]   /home/arik/ros2_ws/src/build/zed_topic_benchmark_interfaces/ament_cmake_core/package.cmake)
+[0.911s]   returned error code 1
+[0.911s] Call Stack (most recent call first):
+[0.911s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[0.911s]   /opt/ros/jazzy/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:42 (ament_package_xml)
+[0.911s]   CMakeLists.txt:58 (ament_auto_find_build_dependencies)
+[0.911s] 
+[0.911s] [0m
+[1.163s] Invoked command in '/home/arik/ros2_ws/src/build/zed_topic_benchmark_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_interfaces -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/zed_topic_benchmark_interfaces

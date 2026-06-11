@@ -1,0 +1,26 @@
+[2.800s] Invoking command in '/home/arik/ros2_ws/src/joystick_udp': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/joystick_udp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/joystick_udp build --build-base /home/arik/ros2_ws/build/joystick_udp/build install --record /home/arik/ros2_ws/build/joystick_udp/install.log --single-version-externally-managed install_data
+[3.298s] running egg_info
+[3.337s] writing ../../build/joystick_udp/joystick_udp.egg-info/PKG-INFO
+[3.338s] writing dependency_links to ../../build/joystick_udp/joystick_udp.egg-info/dependency_links.txt
+[3.339s] writing entry points to ../../build/joystick_udp/joystick_udp.egg-info/entry_points.txt
+[3.339s] writing requirements to ../../build/joystick_udp/joystick_udp.egg-info/requires.txt
+[3.339s] writing top-level names to ../../build/joystick_udp/joystick_udp.egg-info/top_level.txt
+[3.425s] reading manifest file '../../build/joystick_udp/joystick_udp.egg-info/SOURCES.txt'
+[3.426s] writing manifest file '../../build/joystick_udp/joystick_udp.egg-info/SOURCES.txt'
+[3.426s] running build
+[3.426s] running build_py
+[3.427s] copying joystick_udp/__init__.py -> /home/arik/ros2_ws/build/joystick_udp/build/lib/joystick_udp
+[3.428s] copying joystick_udp/joystick.py -> /home/arik/ros2_ws/build/joystick_udp/build/lib/joystick_udp
+[3.428s] running install
+[3.437s] running install_lib
+[3.480s] running install_data
+[3.480s] copying resource/joystick_udp -> /home/arik/ros2_ws/install/joystick_udp/share/ament_index/resource_index/packages
+[3.481s] copying package.xml -> /home/arik/ros2_ws/install/joystick_udp/share/joystick_udp
+[3.481s] copying launch/joystick_launch.py -> /home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/launch
+[3.481s] running install_egg_info
+[3.531s] removing '/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages/joystick_udp-1.0.0-py3.12.egg-info' (and everything under it)
+[3.531s] Copying ../../build/joystick_udp/joystick_udp.egg-info to /home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages/joystick_udp-1.0.0-py3.12.egg-info
+[3.532s] running install_scripts
+[3.775s] Installing joystick_node script to /home/arik/ros2_ws/install/joystick_udp/lib/joystick_udp
+[3.777s] writing list of installed files to '/home/arik/ros2_ws/build/joystick_udp/install.log'
+[3.856s] Invoked command in '/home/arik/ros2_ws/src/joystick_udp' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/joystick_udp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/joystick_udp build --build-base /home/arik/ros2_ws/build/joystick_udp/build install --record /home/arik/ros2_ws/build/joystick_udp/install.log --single-version-externally-managed install_data

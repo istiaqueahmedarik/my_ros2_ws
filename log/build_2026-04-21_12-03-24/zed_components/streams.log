@@ -1,0 +1,48 @@
+[0.038s] Invoking command in '/home/arik/ros2_ws/build/zed_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/home/arik/ros2_ws/install/zed_ipc:/home/arik/ros2_ws/install/robot_loc_nav:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/camera_stream_ros2:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/zed_components
+[0.958s] -- The C compiler identification is GNU 13.3.0
+[0.959s] -- The CXX compiler identification is GNU 13.3.0
+[0.959s] -- Detecting C compiler ABI info
+[0.959s] -- Detecting C compiler ABI info - done
+[0.959s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.959s] -- Detecting C compile features
+[0.959s] -- Detecting C compile features - done
+[0.959s] -- Detecting CXX compiler ABI info
+[0.959s] -- Detecting CXX compiler ABI info - done
+[0.959s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.959s] -- Detecting CXX compile features
+[0.959s] -- Detecting CXX compile features - done
+[0.960s] -- Looking for sgemm_
+[0.960s] -- Looking for sgemm_ - not found
+[0.960s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.960s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.960s] -- Found Threads: TRUE
+[0.960s] -- Looking for sgemm_
+[0.960s] -- Looking for sgemm_ - found
+[0.960s] -- Found BLAS: /usr/lib/x86_64-linux-gnu/libopenblas.so
+[0.960s] -- Configuring incomplete, errors occurred!
+[0.960s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.960s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.960s]   CMake.
+[0.961s] 
+[0.961s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.961s]   to tell CMake that the project requires at least <min> but has been updated
+[0.961s]   to work with policies introduced by <max> or earlier.
+[0.961s] 
+[0.961s] [0m
+[0.961s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:79 (find_package):
+[0.961s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[0.961s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[0.961s]   set the policy and suppress this warning.
+[0.961s] 
+[0.961s] Call Stack (most recent call first):
+[0.961s]   CMakeLists.txt:84 (find_package)
+[0.961s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[0.961s] [0m
+[0.962s] [31mCMake Error at /home/arik/miniforge3/lib/python3.13/site-packages/cmake/data/share/cmake-4.1/Modules/FindCUDA.cmake:885 (message):
+[0.962s]   Specify CUDA_TOOLKIT_ROOT_DIR
+[0.962s] Call Stack (most recent call first):
+[0.962s]   /usr/local/zed/zed-config.cmake:79 (find_package)
+[0.962s]   CMakeLists.txt:84 (find_package)
+[0.962s] 
+[0.962s] [0m
+[0.970s] Invoked command in '/home/arik/ros2_ws/build/zed_components' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/home/arik/ros2_ws/install/zed_ipc:/home/arik/ros2_ws/install/robot_loc_nav:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/camera_stream_ros2:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/zed_components

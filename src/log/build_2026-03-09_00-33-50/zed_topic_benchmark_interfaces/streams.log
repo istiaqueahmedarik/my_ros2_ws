@@ -1,0 +1,33 @@
+[0.117s] Invoking command in '/home/arik/ros2_ws/src/build/zed_topic_benchmark_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_interfaces -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/zed_topic_benchmark_interfaces
+[1.313s] -- The C compiler identification is GNU 13.3.0
+[1.315s] -- The CXX compiler identification is GNU 13.3.0
+[1.317s] -- Detecting C compiler ABI info
+[1.318s] -- Detecting C compiler ABI info - done
+[1.318s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.318s] -- Detecting C compile features
+[1.319s] -- Detecting C compile features - done
+[1.319s] -- Detecting CXX compiler ABI info
+[1.319s] -- Detecting CXX compiler ABI info - done
+[1.319s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.320s] -- Detecting CXX compile features
+[1.326s] -- Detecting CXX compile features - done
+[1.326s] -- Found ament_cmake_auto: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+[1.329s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter 
+[2.180s] Traceback (most recent call last):
+[2.189s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[2.190s]     from catkin_pkg.package import parse_package_string
+[2.192s] ModuleNotFoundError: No module named 'catkin_pkg'
+[2.207s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[2.207s]   execute_process(/home/arik/miniforge3/bin/python3
+[2.207s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[2.208s]   /home/arik/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_interfaces/package.xml
+[2.208s]   /home/arik/ros2_ws/src/build/zed_topic_benchmark_interfaces/ament_cmake_core/package.cmake)
+[2.208s]   returned error code 1
+[2.209s] Call Stack (most recent call first):
+[2.209s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[2.209s] -- Configuring incomplete, errors occurred!
+[2.209s]   /opt/ros/jazzy/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:42 (ament_package_xml)
+[2.210s]   CMakeLists.txt:58 (ament_auto_find_build_dependencies)
+[2.210s] 
+[2.210s] [0m
+[2.227s] Invoked command in '/home/arik/ros2_ws/src/build/zed_topic_benchmark_interfaces' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/zed-ros2-examples/tools/zed_benchmark_interfaces -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/zed_topic_benchmark_interfaces

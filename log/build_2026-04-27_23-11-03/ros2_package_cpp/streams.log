@@ -1,0 +1,40 @@
+[0.137s] Invoking command in '/home/arik/ros2_ws/build/ros2_package_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/ros2_package_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_package_cpp
+[0.788s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.789s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.789s]   CMake.
+[0.789s] 
+[0.790s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.790s]   to tell CMake that the project requires at least <min> but has been updated
+[0.790s]   to work with policies introduced by <max> or earlier.
+[0.790s] 
+[0.791s] [0m
+[1.041s] -- The C compiler identification is GNU 13.3.0
+[1.430s] -- The CXX compiler identification is GNU 13.3.0
+[1.493s] -- Detecting C compiler ABI info
+[1.763s] -- Detecting C compiler ABI info - done
+[1.826s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.827s] -- Detecting C compile features
+[1.829s] -- Detecting C compile features - done
+[1.870s] -- Detecting CXX compiler ABI info
+[2.135s] -- Detecting CXX compiler ABI info - done
+[2.245s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.245s] -- Detecting CXX compile features
+[2.246s] -- Detecting CXX compile features - done
+[2.289s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.561s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+[3.815s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.094s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[4.351s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.440s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.535s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.654s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.057s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[5.078s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[5.347s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")
+[5.409s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+[5.469s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.733s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[5.782s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[6.021s] -- Configuring done (5.2s)
+[6.058s] -- Generating done (0.0s)
+[6.066s] -- Build files have been written to: /home/arik/ros2_ws/build/ros2_package_cpp

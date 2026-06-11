@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/arik/ros2_ws/build/ros2_package_cpp/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

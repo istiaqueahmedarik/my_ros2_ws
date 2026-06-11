@@ -1,0 +1,24 @@
+running egg_info
+writing ../../build/joystick_udp/joystick_udp.egg-info/PKG-INFO
+writing dependency_links to ../../build/joystick_udp/joystick_udp.egg-info/dependency_links.txt
+writing entry points to ../../build/joystick_udp/joystick_udp.egg-info/entry_points.txt
+writing requirements to ../../build/joystick_udp/joystick_udp.egg-info/requires.txt
+writing top-level names to ../../build/joystick_udp/joystick_udp.egg-info/top_level.txt
+reading manifest file '../../build/joystick_udp/joystick_udp.egg-info/SOURCES.txt'
+writing manifest file '../../build/joystick_udp/joystick_udp.egg-info/SOURCES.txt'
+running build
+running build_py
+copying joystick_udp/__init__.py -> /home/arik/ros2_ws/build/joystick_udp/build/lib/joystick_udp
+copying joystick_udp/joystick.py -> /home/arik/ros2_ws/build/joystick_udp/build/lib/joystick_udp
+running install
+running install_lib
+running install_data
+copying resource/joystick_udp -> /home/arik/ros2_ws/install/joystick_udp/share/ament_index/resource_index/packages
+copying package.xml -> /home/arik/ros2_ws/install/joystick_udp/share/joystick_udp
+copying launch/joystick_launch.py -> /home/arik/ros2_ws/install/joystick_udp/share/joystick_udp/launch
+running install_egg_info
+removing '/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages/joystick_udp-1.0.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/joystick_udp/joystick_udp.egg-info to /home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages/joystick_udp-1.0.0-py3.12.egg-info
+running install_scripts
+Installing joystick_node script to /home/arik/ros2_ws/install/joystick_udp/lib/joystick_udp
+writing list of installed files to '/home/arik/ros2_ws/build/joystick_udp/install.log'

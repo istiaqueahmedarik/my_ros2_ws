@@ -1,0 +1,19 @@
+[5.931s] Invoking command in '/home/arik/ros2_ws/build/lerobot_ros2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/lerobot_ros2/build --no-deps symlink_data
+[7.361s] running develop
+[8.401s] running egg_info
+[8.498s] writing lerobot_ros2.egg-info/PKG-INFO
+[8.499s] writing dependency_links to lerobot_ros2.egg-info/dependency_links.txt
+[8.499s] writing entry points to lerobot_ros2.egg-info/entry_points.txt
+[8.501s] writing requirements to lerobot_ros2.egg-info/requires.txt
+[8.502s] writing top-level names to lerobot_ros2.egg-info/top_level.txt
+[8.711s] reading manifest file 'lerobot_ros2.egg-info/SOURCES.txt'
+[8.711s] writing manifest file 'lerobot_ros2.egg-info/SOURCES.txt'
+[9.003s] running build_ext
+[9.003s] Creating /home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot-ros2.egg-link (link to .)
+[9.005s] Installing lerobot_calibrate script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[9.005s] Installing lerobot_publisher script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[9.005s] Installing lerobot_visualizer script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[9.006s] 
+[9.006s] Installed /home/arik/ros2_ws/build/lerobot_ros2
+[9.006s] running symlink_data
+[9.083s] Invoked command in '/home/arik/ros2_ws/build/lerobot_ros2' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/lerobot_ros2/build --no-deps symlink_data

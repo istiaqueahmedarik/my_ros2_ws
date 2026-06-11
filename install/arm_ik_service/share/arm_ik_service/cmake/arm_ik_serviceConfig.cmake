@@ -1,0 +1,1 @@
+/home/arik/ros2_ws/build/arm_ik_service/ament_cmake_core/arm_ik_serviceConfig.cmake

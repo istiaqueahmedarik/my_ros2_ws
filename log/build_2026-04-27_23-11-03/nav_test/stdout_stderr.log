@@ -1,0 +1,22 @@
+running develop
+running egg_info
+creating nav_test.egg-info
+writing nav_test.egg-info/PKG-INFO
+writing dependency_links to nav_test.egg-info/dependency_links.txt
+writing entry points to nav_test.egg-info/entry_points.txt
+writing requirements to nav_test.egg-info/requires.txt
+writing top-level names to nav_test.egg-info/top_level.txt
+writing manifest file 'nav_test.egg-info/SOURCES.txt'
+reading manifest file 'nav_test.egg-info/SOURCES.txt'
+writing manifest file 'nav_test.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages/nav-test.egg-link (link to .)
+Installing nav_master script to /home/arik/ros2_ws/install/nav_test/lib/nav_test
+
+Installed /home/arik/ros2_ws/build/nav_test
+running symlink_data
+creating /home/arik/ros2_ws/install/nav_test/share/ament_index
+creating /home/arik/ros2_ws/install/nav_test/share/ament_index/resource_index
+creating /home/arik/ros2_ws/install/nav_test/share/ament_index/resource_index/packages
+symbolically linking /home/arik/ros2_ws/build/nav_test/resource/nav_test -> /home/arik/ros2_ws/install/nav_test/share/ament_index/resource_index/packages
+symbolically linking /home/arik/ros2_ws/build/nav_test/package.xml -> /home/arik/ros2_ws/install/nav_test/share/nav_test

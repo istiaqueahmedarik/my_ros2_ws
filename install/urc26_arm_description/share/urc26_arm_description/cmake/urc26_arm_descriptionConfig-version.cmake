@@ -1,0 +1,1 @@
+/home/arik/ros2_ws/build/urc26_arm_description/ament_cmake_core/urc26_arm_descriptionConfig-version.cmake

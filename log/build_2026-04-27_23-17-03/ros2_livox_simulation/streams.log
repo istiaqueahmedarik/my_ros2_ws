@@ -1,0 +1,40 @@
+[2.929s] Invoking command in '/home/arik/ros2_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation
+[3.218s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[3.218s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[3.218s]   CMake.
+[3.219s] 
+[3.219s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[3.219s]   to tell CMake that the project requires at least <min> but has been updated
+[3.219s]   to work with policies introduced by <max> or earlier.
+[3.219s] 
+[3.220s] [0m
+[3.236s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.001s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[4.027s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[4.153s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[4.211s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[4.277s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.364s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.651s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.656s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.949s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.256s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[5.372s] -- Configuring incomplete, errors occurred!
+[5.373s] [31mCMake Error at CMakeLists.txt:22 (find_package):
+[5.373s]   By not providing "Findgazebo_dev.cmake" in CMAKE_MODULE_PATH this project
+[5.373s]   has asked CMake to find a package configuration file provided by
+[5.373s]   "gazebo_dev", but CMake did not find one.
+[5.374s] 
+[5.374s]   Could not find a package configuration file provided by "gazebo_dev" with
+[5.374s]   any of the following names:
+[5.374s] 
+[5.375s]     gazebo_devConfig.cmake
+[5.375s]     gazebo_dev-config.cmake
+[5.375s] 
+[5.376s]   Add the installation prefix of "gazebo_dev" to CMAKE_PREFIX_PATH or set
+[5.376s]   "gazebo_dev_DIR" to a directory containing one of the above files.  If
+[5.380s]   "gazebo_dev" provides a separate development package or SDK, be sure it has
+[5.380s]   been installed.
+[5.381s] 
+[5.381s] [0m
+[5.394s] Invoked command in '/home/arik/ros2_ws/build/ros2_livox_simulation' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation

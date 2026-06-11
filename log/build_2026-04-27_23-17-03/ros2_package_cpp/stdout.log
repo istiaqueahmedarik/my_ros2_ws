@@ -1,0 +1,4 @@
+[ 33%] [32mBuilding CXX object CMakeFiles/motor_bridge_1.dir/src/teensy_serial_backend.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/motor_bridge_1.dir/src/motor_bridge_1.cpp.o[0m
+[100%] [1m[32mLinking CXX executable motor_bridge_1[0m
+[100%] Built target motor_bridge_1

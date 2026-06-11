@@ -1,0 +1,2 @@
+[console_scripts]
+yolo_detector_node = yolo_object_detection.yolo_detector_node:main

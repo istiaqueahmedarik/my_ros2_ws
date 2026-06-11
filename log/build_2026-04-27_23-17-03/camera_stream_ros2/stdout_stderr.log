@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing camera_stream_ros2.egg-info/PKG-INFO
+writing dependency_links to camera_stream_ros2.egg-info/dependency_links.txt
+writing entry points to camera_stream_ros2.egg-info/entry_points.txt
+writing requirements to camera_stream_ros2.egg-info/requires.txt
+writing top-level names to camera_stream_ros2.egg-info/top_level.txt
+reading manifest file 'camera_stream_ros2.egg-info/SOURCES.txt'
+writing manifest file 'camera_stream_ros2.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera-stream-ros2.egg-link (link to .)
+Installing receiver script to /home/arik/ros2_ws/install/camera_stream_ros2/lib/camera_stream_ros2
+Installing streamer script to /home/arik/ros2_ws/install/camera_stream_ros2/lib/camera_stream_ros2
+
+Installed /home/arik/ros2_ws/build/camera_stream_ros2
+running symlink_data

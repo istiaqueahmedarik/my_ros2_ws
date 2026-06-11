@@ -1,0 +1,26 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/simulation.launch.py
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/spawn_obstacle.launch.py
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_params.yaml
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_view.rviz
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/urdf/diff_bot.urdf.xacro
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/worlds/nav_test_world.sdf
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_box/model.sdf
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_cylinder/model.sdf
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/lib/diff_bot_sim/spawn_obstacle.py
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/package_run_dependencies/diff_bot_sim
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/parent_prefix_path/diff_bot_sim
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.sh
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.dsv
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.sh
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.dsv
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.bash
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.sh
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.zsh
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.dsv
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.dsv
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/packages/diff_bot_sim
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig.cmake
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig-version.cmake
+-- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.xml

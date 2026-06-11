@@ -1,0 +1,129 @@
+[0.031s] Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/home/arik/ros2_ws/install/zed_ipc:/home/arik/ros2_ws/install/robot_loc_nav:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/camera_stream_ros2:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/arm_ik_service -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/arm_ik_service
+[0.955s] -- The C compiler identification is GNU 13.3.0
+[0.955s] -- The CXX compiler identification is GNU 13.3.0
+[0.955s] -- Detecting C compiler ABI info
+[0.955s] -- Detecting C compiler ABI info - done
+[0.955s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.955s] -- Detecting C compile features
+[0.956s] -- Detecting C compile features - done
+[0.956s] -- Detecting CXX compiler ABI info
+[0.956s] -- Detecting CXX compiler ABI info - done
+[0.956s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.956s] -- Detecting CXX compile features
+[0.956s] -- Detecting CXX compile features - done
+[0.956s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.956s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter
+[0.956s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.956s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.957s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.957s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.957s]   CMake.
+[0.957s] 
+[0.957s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.957s]   to tell CMake that the project requires at least <min> but has been updated
+[0.957s]   to work with policies introduced by <max> or earlier.
+[0.957s] 
+[0.957s] [0m
+[0.960s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.979s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.015s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.120s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.126s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.224s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")
+[1.247s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+[1.269s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.376s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.440s] -- Found moveit_ros_planning_interface: 2.12.4 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)
+[1.440s] [33mCMake Warning (dev) at /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/ConfigExtras.cmake:7 (find_package):
+[1.440s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.441s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.441s]   set the policy and suppress this warning.
+[1.441s] 
+[1.441s] Call Stack (most recent call first):
+[1.441s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/moveit_ros_planning_interfaceConfig.cmake:41 (include)
+[1.441s]   CMakeLists.txt:13 (find_package)
+[1.441s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.441s] [0m
+[1.528s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread
+[1.728s] [33mCMake Warning (dev) at /opt/ros/jazzy/share/moveit_core/cmake/ConfigExtras.cmake:3 (find_package):
+[1.728s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.728s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.728s]   set the policy and suppress this warning.
+[1.729s] 
+[1.729s] Call Stack (most recent call first):
+[1.729s]   /opt/ros/jazzy/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[1.729s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.729s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/moveit_ros_planning_interfaceConfig.cmake:41 (include)
+[1.729s]   CMakeLists.txt:13 (find_package)
+[1.729s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.729s] [0m
+[1.750s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread
+[1.846s] -- Found parameter_traits: 0.6.0 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[1.864s] -- Found rclcpp_lifecycle: 28.1.16 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[1.903s] [33mCMake Warning (dev) at /opt/ros/jazzy/share/geometric_shapes/cmake/ConfigExtras.cmake:31 (find_package):
+[1.903s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.903s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.903s]   set the policy and suppress this warning.
+[1.903s] 
+[1.903s] Call Stack (most recent call first):
+[1.903s]   /opt/ros/jazzy/share/geometric_shapes/cmake/geometric_shapesConfig.cmake:41 (include)
+[1.903s]   /opt/ros/jazzy/share/moveit_core/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.904s]   /opt/ros/jazzy/share/moveit_core/cmake/moveit_coreConfig.cmake:41 (include)
+[1.904s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.904s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/moveit_ros_planning_interfaceConfig.cmake:41 (include)
+[1.904s]   CMakeLists.txt:13 (find_package)
+[1.904s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.904s] [0m
+[1.907s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem
+[1.984s] -- Found Eigen3: TRUE (found version "3.4.0")
+[1.984s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[2.164s] [33mCMake Warning (dev) at /opt/ros/jazzy/share/moveit_ros_planning/cmake/ConfigExtras.cmake:3 (find_package):
+[2.164s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.164s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.164s]   set the policy and suppress this warning.
+[2.164s] 
+[2.164s] Call Stack (most recent call first):
+[2.164s]   /opt/ros/jazzy/share/moveit_ros_planning/cmake/moveit_ros_planningConfig.cmake:41 (include)
+[2.164s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.164s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/moveit_ros_planning_interfaceConfig.cmake:41 (include)
+[2.164s]   CMakeLists.txt:13 (find_package)
+[2.164s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.164s] [0m
+[2.168s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono
+[2.208s] [33mCMake Warning (dev) at /opt/ros/jazzy/share/moveit_ros_warehouse/cmake/ConfigExtras.cmake:3 (find_package):
+[2.208s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.209s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.209s]   set the policy and suppress this warning.
+[2.209s] 
+[2.209s] Call Stack (most recent call first):
+[2.209s]   /opt/ros/jazzy/share/moveit_ros_warehouse/cmake/moveit_ros_warehouseConfig.cmake:41 (include)
+[2.209s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.209s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/moveit_ros_planning_interfaceConfig.cmake:41 (include)
+[2.209s]   CMakeLists.txt:13 (find_package)
+[2.209s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.209s] [0m
+[2.213s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options
+[2.236s] [33mCMake Warning (dev) at /opt/ros/jazzy/share/moveit_ros_move_group/cmake/ConfigExtras.cmake:3 (find_package):
+[2.236s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[2.236s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[2.236s]   set the policy and suppress this warning.
+[2.236s] 
+[2.236s] Call Stack (most recent call first):
+[2.236s]   /opt/ros/jazzy/share/moveit_ros_move_group/cmake/moveit_ros_move_groupConfig.cmake:41 (include)
+[2.237s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[2.237s]   /opt/ros/jazzy/share/moveit_ros_planning_interface/cmake/moveit_ros_planning_interfaceConfig.cmake:41 (include)
+[2.237s]   CMakeLists.txt:13 (find_package)
+[2.237s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.237s] [0m
+[2.240s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread
+[2.277s] -- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.380s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.380s] -- Configured cppcheck include dirs: 
+[2.380s] -- Configured cppcheck exclude dirs and/or files: 
+[2.381s] -- Added test 'lint_cmake' to check CMake code style
+[2.382s] -- Added test 'uncrustify' to check C / C++ code style
+[2.383s] -- Configured uncrustify additional arguments: 
+[2.384s] -- Added test 'xmllint' to check XML markup files
+[2.386s] -- Configuring done (2.2s)
+[2.392s] -- Generating done (0.0s)
+[2.393s] -- Build files have been written to: /home/arik/ros2_ws/build/arm_ik_service

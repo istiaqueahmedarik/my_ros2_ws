@@ -1,0 +1,39 @@
+running egg_info
+writing ../../build/lerobot_ros2/lerobot_ros2.egg-info/PKG-INFO
+writing dependency_links to ../../build/lerobot_ros2/lerobot_ros2.egg-info/dependency_links.txt
+writing entry points to ../../build/lerobot_ros2/lerobot_ros2.egg-info/entry_points.txt
+writing requirements to ../../build/lerobot_ros2/lerobot_ros2.egg-info/requires.txt
+writing top-level names to ../../build/lerobot_ros2/lerobot_ros2.egg-info/top_level.txt
+reading manifest file '../../build/lerobot_ros2/lerobot_ros2.egg-info/SOURCES.txt'
+writing manifest file '../../build/lerobot_ros2/lerobot_ros2.egg-info/SOURCES.txt'
+running build
+running build_py
+copying lerobot_ros2/leader_arm.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+copying lerobot_ros2/__init__.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+copying lerobot_ros2/lerobot_visualizer.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+copying lerobot_ros2/lerobot_udp_tx.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+copying lerobot_ros2/lerobot_calibrate.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+copying lerobot_ros2/lerobot_publisher.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+running install
+running install_lib
+running install_data
+copying resource/lerobot_ros2 -> /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index/resource_index/packages
+copying package.xml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2
+copying launch/lerobot_publisher.launch.py -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/launch
+copying config/rarm5_lerobot.yaml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/config
+copying urdf/design.xacro -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+copying urdf/link_2.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+copying urdf/link_1.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+copying urdf/link_3.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+copying urdf/link_4.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+copying urdf/link_5.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+copying urdf/base_link.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+running install_egg_info
+removing '/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot_ros2-0.1.0-py3.12.egg-info' (and everything under it)
+Copying ../../build/lerobot_ros2/lerobot_ros2.egg-info to /home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot_ros2-0.1.0-py3.12.egg-info
+running install_scripts
+Installing lerobot_calibrate script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+Installing lerobot_publisher script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+Installing lerobot_udp_tx script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+Installing lerobot_visualizer script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+writing list of installed files to '/home/arik/ros2_ws/build/lerobot_ros2/install.log'

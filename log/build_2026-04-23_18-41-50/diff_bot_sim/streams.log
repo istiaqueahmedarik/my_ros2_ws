@@ -1,0 +1,17 @@
+[1.598s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/diff_bot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/diff_bot_sim
+[2.327s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[2.327s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.328s]   CMake.
+[2.328s] 
+[2.328s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.328s]   to tell CMake that the project requires at least <min> but has been updated
+[2.328s]   to work with policies introduced by <max> or earlier.
+[2.328s] 
+[2.328s] [0m
+[2.332s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.357s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.600s] -- Configuring done (0.8s)
+[2.609s] -- Generating done (0.0s)
+[2.611s] -- Build files have been written to: /home/arik/ros2_ws/build/diff_bot_sim
+[2.978s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/diff_bot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/diff_bot_sim
+[2.979s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8

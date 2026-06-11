@@ -1,0 +1,17 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/package_run_dependencies/arm_ik_service
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/parent_prefix_path/arm_ik_service
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/ament_prefix_path.sh
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/ament_prefix_path.dsv
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/path.sh
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/path.dsv
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.bash
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.sh
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.zsh
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.dsv
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.dsv
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/packages/arm_ik_service
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/cmake/arm_ik_serviceConfig.cmake
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/cmake/arm_ik_serviceConfig-version.cmake
+-- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.xml

@@ -1,0 +1,10 @@
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/uninstall.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/ros2_package_cpp_uninstall.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/motor_bridge_1.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/test.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/edit_cache.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/rebuild_cache.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/list_install_components.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/install.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/install/local.dir
+/home/arik/ros2_ws/build/ros2_package_cpp/CMakeFiles/install/strip.dir

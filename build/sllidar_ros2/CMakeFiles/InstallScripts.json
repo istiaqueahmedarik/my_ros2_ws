@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/arik/ros2_ws/build/sllidar_ros2/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

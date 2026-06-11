@@ -1,0 +1,1 @@
+/home/arik/ros2_ws/build/diff_bot_sim/ament_cmake_core/diff_bot_simConfig-version.cmake

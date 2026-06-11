@@ -1,0 +1,32 @@
+[1.189s] Invoking command in '/home/arik/ros2_ws/src/build/so_100_arm': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/SO-100-arm -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/so_100_arm
+[1.421s] -- The C compiler identification is GNU 13.3.0
+[1.655s] -- The CXX compiler identification is GNU 13.3.0
+[1.713s] -- Detecting C compiler ABI info
+[2.080s] -- Detecting C compiler ABI info - done
+[2.121s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.122s] -- Detecting C compile features
+[2.123s] -- Detecting C compile features - done
+[2.154s] -- Detecting CXX compiler ABI info
+[2.449s] -- Detecting CXX compiler ABI info - done
+[2.484s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.485s] -- Detecting CXX compile features
+[2.486s] -- Detecting CXX compile features - done
+[2.500s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.863s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter 
+[3.297s] Traceback (most recent call last):
+[3.305s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[3.305s]     from catkin_pkg.package import parse_package_string
+[3.306s] ModuleNotFoundError: No module named 'catkin_pkg'
+[3.319s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[3.319s]   execute_process(/home/arik/miniforge3/bin/python3
+[3.320s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[3.320s]   /home/arik/ros2_ws/src/SO-100-arm/package.xml
+[3.320s]   /home/arik/ros2_ws/src/build/so_100_arm/ament_cmake_core/package.cmake)
+[3.320s]   returned error code 1
+[3.320s] Call Stack (most recent call first):
+[3.321s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[3.321s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)
+[3.321s]   CMakeLists.txt:16 (ament_package)
+[3.321s] 
+[3.322s] [0m
+[3.322s] -- Configuring incomplete, errors occurred!

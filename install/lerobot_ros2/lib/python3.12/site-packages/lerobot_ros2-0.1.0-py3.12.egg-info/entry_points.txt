@@ -1,0 +1,5 @@
+[console_scripts]
+lerobot_calibrate = lerobot_ros2.lerobot_calibrate:main
+lerobot_publisher = lerobot_ros2.lerobot_publisher:main
+lerobot_udp_tx = lerobot_ros2.lerobot_udp_tx:main
+lerobot_visualizer = lerobot_ros2.lerobot_visualizer:main

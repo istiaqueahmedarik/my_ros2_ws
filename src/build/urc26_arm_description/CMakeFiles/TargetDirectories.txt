@@ -1,0 +1,9 @@
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/uninstall.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/urc26_arm_description_uninstall.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/test.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/edit_cache.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/rebuild_cache.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/list_install_components.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/install.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/install/local.dir
+/home/arik/ros2_ws/src/build/urc26_arm_description/CMakeFiles/install/strip.dir

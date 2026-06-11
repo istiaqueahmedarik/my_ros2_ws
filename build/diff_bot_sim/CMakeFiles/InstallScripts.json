@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/arik/ros2_ws/build/diff_bot_sim/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

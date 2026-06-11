@@ -1,0 +1,111 @@
+[0.000000] (-) TimerEvent: {}
+[0.000852] (-) JobUnselected: {'identifier': 'arm_ik_service'}
+[0.000958] (-) JobUnselected: {'identifier': 'camera_stream_ros2'}
+[0.001029] (-) JobUnselected: {'identifier': 'diff_bot_sim'}
+[0.001090] (-) JobUnselected: {'identifier': 'joystick_udp'}
+[0.001168] (-) JobUnselected: {'identifier': 'lerobot_ros2'}
+[0.001235] (-) JobUnselected: {'identifier': 'nav_test'}
+[0.001314] (-) JobUnselected: {'identifier': 'ros2_livox_simulation'}
+[0.001378] (-) JobUnselected: {'identifier': 'ros2_package_cpp'}
+[0.001442] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.001525] (-) JobUnselected: {'identifier': 'urc26_arm_description'}
+[0.001575] (-) JobUnselected: {'identifier': 'yolo_object_detection'}
+[0.001631] (autonomous_control) JobQueued: {'identifier': 'autonomous_control', 'dependencies': OrderedDict()}
+[0.002576] (autonomous_control) JobStarted: {'identifier': 'autonomous_control'}
+[0.099202] (-) TimerEvent: {}
+[0.204593] (-) TimerEvent: {}
+[0.306625] (-) TimerEvent: {}
+[0.407497] (-) TimerEvent: {}
+[0.508850] (-) TimerEvent: {}
+[0.610050] (-) TimerEvent: {}
+[0.710597] (-) TimerEvent: {}
+[0.811198] (-) TimerEvent: {}
+[0.911954] (-) TimerEvent: {}
+[1.012597] (-) TimerEvent: {}
+[1.113142] (-) TimerEvent: {}
+[1.213669] (-) TimerEvent: {}
+[1.314288] (-) TimerEvent: {}
+[1.414804] (-) TimerEvent: {}
+[1.515268] (-) TimerEvent: {}
+[1.615720] (-) TimerEvent: {}
+[1.716163] (-) TimerEvent: {}
+[1.817089] (-) TimerEvent: {}
+[1.917615] (-) TimerEvent: {}
+[2.018249] (-) TimerEvent: {}
+[2.119283] (-) TimerEvent: {}
+[2.221064] (-) TimerEvent: {}
+[2.321620] (-) TimerEvent: {}
+[2.422322] (-) TimerEvent: {}
+[2.523057] (-) TimerEvent: {}
+[2.623565] (-) TimerEvent: {}
+[2.724101] (-) TimerEvent: {}
+[2.824595] (-) TimerEvent: {}
+[2.925077] (-) TimerEvent: {}
+[3.025590] (-) TimerEvent: {}
+[3.126039] (-) TimerEvent: {}
+[3.226565] (-) TimerEvent: {}
+[3.329379] (-) TimerEvent: {}
+[3.430034] (-) TimerEvent: {}
+[3.530542] (-) TimerEvent: {}
+[3.631000] (-) TimerEvent: {}
+[3.731528] (-) TimerEvent: {}
+[3.831997] (-) TimerEvent: {}
+[3.932715] (-) TimerEvent: {}
+[3.997265] (autonomous_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/autonomous_control', 'build', '--build-base', '/home/arik/ros2_ws/build/autonomous_control/build', 'install', '--record', '/home/arik/ros2_ws/build/autonomous_control/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arik/ros2_ws/src/autonomous_control', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'arik', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'OLLAMA_API_KEY': 'a750379d9779461797c4f71947ec6e69.CKXGVMP5n0dHKOqx9s_ToMOF', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arik', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/arik/ros2_ws/src/autonomous_control/joystick_udp_auto', 'DESKTOP_SESSION': 'ubuntu-wayland', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '4407', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=4f8393c055dc3bd63e1e946f6a06b1c2', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/arik/miniforge3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arik/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arik', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arik', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/arik/miniforge3/bin:/home/arik/miniforge3/condabin:/home/arik/.npm-global/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/arik/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arik:@/tmp/.ICE-unix/4407,unix/arik:/tmp/.ICE-unix/4407', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a5abbe4e_9299_4a5c_95fc_1d487210239f', 'GNOME_SETUP_DISPLAY': ':2', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/arik/miniforge3', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu-wayland', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.8L56O3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.281', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/arik/miniforge3/etc/xml/catalog file:///etc/xml/catalog', 'AMENT_PREFIX_PATH': '/home/arik/ros2_ws/install/urc26_arm_description:/home/arik/ros2_ws/install/sllidar_ros2:/home/arik/ros2_ws/install/ros2_package_cpp:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/home/arik/ros2_ws/install/arm_ik_service:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/arik/miniforge3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu-wayland', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', '_CONDA_EXE': '/home/arik/miniforge3/bin/conda', 'MAMBA_EXE': '/home/arik/miniforge3/bin/mamba', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arik/ros2_ws/build/autonomous_control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-wayland:/etc/xdg', 'CONDA_EXE': '/home/arik/miniforge3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=4f8393c055dc3bd63e1e946f6a06b1c2', 'XDG_DATA_DIRS': '/usr/share/ubuntu-wayland:/usr/share/gnome:/home/arik/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:/home/arik/ros2_ws/build/nav_test:/home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:/home/arik/ros2_ws/build/joystick_udp:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:/home/arik/ros2_ws/build/camera_stream_ros2:/home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/arik/miniforge3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arik/ros2_ws/install/urc26_arm_description:/home/arik/ros2_ws/install/sllidar_ros2:/home/arik/ros2_ws/install/ros2_package_cpp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/arm_ik_service:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[4.032897] (-) TimerEvent: {}
+[4.134009] (-) TimerEvent: {}
+[4.234980] (-) TimerEvent: {}
+[4.335526] (-) TimerEvent: {}
+[4.436140] (-) TimerEvent: {}
+[4.537817] (-) TimerEvent: {}
+[4.639045] (-) TimerEvent: {}
+[4.740281] (-) TimerEvent: {}
+[4.841062] (-) TimerEvent: {}
+[4.942340] (-) TimerEvent: {}
+[5.043443] (-) TimerEvent: {}
+[5.144333] (-) TimerEvent: {}
+[5.245241] (-) TimerEvent: {}
+[5.346517] (-) TimerEvent: {}
+[5.447041] (-) TimerEvent: {}
+[5.450659] (autonomous_control) StdoutLine: {'line': b'running egg_info\n'}
+[5.547168] (-) TimerEvent: {}
+[5.558353] (autonomous_control) StdoutLine: {'line': b'writing ../../build/autonomous_control/autonomous_control.egg-info/PKG-INFO\n'}
+[5.559975] (autonomous_control) StdoutLine: {'line': b'writing dependency_links to ../../build/autonomous_control/autonomous_control.egg-info/dependency_links.txt\n'}
+[5.560716] (autonomous_control) StdoutLine: {'line': b'writing entry points to ../../build/autonomous_control/autonomous_control.egg-info/entry_points.txt\n'}
+[5.562004] (autonomous_control) StdoutLine: {'line': b'writing requirements to ../../build/autonomous_control/autonomous_control.egg-info/requires.txt\n'}
+[5.562390] (autonomous_control) StdoutLine: {'line': b'writing top-level names to ../../build/autonomous_control/autonomous_control.egg-info/top_level.txt\n'}
+[5.647549] (-) TimerEvent: {}
+[5.748569] (-) TimerEvent: {}
+[5.784596] (autonomous_control) StdoutLine: {'line': b"reading manifest file '../../build/autonomous_control/autonomous_control.egg-info/SOURCES.txt'\n"}
+[5.787221] (autonomous_control) StdoutLine: {'line': b"writing manifest file '../../build/autonomous_control/autonomous_control.egg-info/SOURCES.txt'\n"}
+[5.788084] (autonomous_control) StdoutLine: {'line': b'running build\n'}
+[5.788405] (autonomous_control) StdoutLine: {'line': b'running build_py\n'}
+[5.789388] (autonomous_control) StdoutLine: {'line': b'copying joystick_udp_auto/__init__.py -> /home/arik/ros2_ws/build/autonomous_control/build/lib/joystick_udp_auto\n'}
+[5.790425] (autonomous_control) StdoutLine: {'line': b'copying joystick_udp_auto/joystick.py -> /home/arik/ros2_ws/build/autonomous_control/build/lib/joystick_udp_auto\n'}
+[5.791693] (autonomous_control) StdoutLine: {'line': b'running install\n'}
+[5.818030] (autonomous_control) StdoutLine: {'line': b'running install_lib\n'}
+[5.848896] (-) TimerEvent: {}
+[5.941370] (autonomous_control) StdoutLine: {'line': b'copying /home/arik/ros2_ws/build/autonomous_control/build/lib/joystick_udp_auto/joystick.py -> /home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/joystick_udp_auto\n'}
+[5.949037] (-) TimerEvent: {}
+[5.949863] (autonomous_control) StdoutLine: {'line': b'byte-compiling /home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/joystick_udp_auto/joystick.py to joystick.cpython-312.pyc\n'}
+[5.962835] (autonomous_control) StdoutLine: {'line': b'running install_data\n'}
+[5.964551] (autonomous_control) StdoutLine: {'line': b'copying resource/autonomous_control -> /home/arik/ros2_ws/install/autonomous_control/share/ament_index/resource_index/packages\n'}
+[5.965747] (autonomous_control) StdoutLine: {'line': b'copying package.xml -> /home/arik/ros2_ws/install/autonomous_control/share/autonomous_control\n'}
+[5.966073] (autonomous_control) StdoutLine: {'line': b'copying launch/joystick_launch.py -> /home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/launch\n'}
+[5.966378] (autonomous_control) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.049808] (-) TimerEvent: {}
+[6.087752] (autonomous_control) StdoutLine: {'line': b"removing '/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/autonomous_control-1.0.0-py3.12.egg-info' (and everything under it)\n"}
+[6.088738] (autonomous_control) StdoutLine: {'line': b'Copying ../../build/autonomous_control/autonomous_control.egg-info to /home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/autonomous_control-1.0.0-py3.12.egg-info\n'}
+[6.092241] (autonomous_control) StdoutLine: {'line': b'running install_scripts\n'}
+[6.149968] (-) TimerEvent: {}
+[6.250496] (-) TimerEvent: {}
+[6.350930] (-) TimerEvent: {}
+[6.451439] (-) TimerEvent: {}
+[6.551949] (-) TimerEvent: {}
+[6.652367] (-) TimerEvent: {}
+[6.693616] (autonomous_control) StdoutLine: {'line': b'Installing joystick_node script to /home/arik/ros2_ws/install/autonomous_control/lib/autonomous_control\n'}
+[6.694517] (autonomous_control) StdoutLine: {'line': b"writing list of installed files to '/home/arik/ros2_ws/build/autonomous_control/install.log'\n"}
+[6.753053] (-) TimerEvent: {}
+[6.797292] (autonomous_control) CommandEnded: {'returncode': 0}
+[6.849408] (autonomous_control) JobEnded: {'identifier': 'autonomous_control', 'rc': 0}
+[6.852370] (-) EventReactorShutdown: {}

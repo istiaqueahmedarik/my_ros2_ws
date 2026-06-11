@@ -1,0 +1,1 @@
+/home/arik/ros2_ws/build/diff_bot_sim/ament_cmake_environment_hooks/local_setup.zsh

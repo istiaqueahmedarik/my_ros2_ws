@@ -1,0 +1,113 @@
+[0.000000] (-) TimerEvent: {}
+[0.000680] (-) JobUnselected: {'identifier': 'arm_ik_service'}
+[0.001358] (-) JobUnselected: {'identifier': 'autonomous_control'}
+[0.001686] (-) JobUnselected: {'identifier': 'camera_stream_ros2'}
+[0.001752] (-) JobUnselected: {'identifier': 'diff_bot_sim'}
+[0.001807] (-) JobUnselected: {'identifier': 'joystick_udp'}
+[0.001877] (-) JobUnselected: {'identifier': 'nav_test'}
+[0.001924] (-) JobUnselected: {'identifier': 'ros2_livox_simulation'}
+[0.001971] (-) JobUnselected: {'identifier': 'ros2_package_cpp'}
+[0.002015] (-) JobUnselected: {'identifier': 'sllidar_ros2'}
+[0.002071] (-) JobUnselected: {'identifier': 'urc26_arm_description'}
+[0.002962] (-) JobUnselected: {'identifier': 'yolo_object_detection'}
+[0.003079] (lerobot_ros2) JobQueued: {'identifier': 'lerobot_ros2', 'dependencies': OrderedDict()}
+[0.003268] (lerobot_ros2) JobStarted: {'identifier': 'lerobot_ros2'}
+[0.099419] (-) TimerEvent: {}
+[0.199831] (-) TimerEvent: {}
+[0.300294] (-) TimerEvent: {}
+[0.400747] (-) TimerEvent: {}
+[0.501214] (-) TimerEvent: {}
+[0.601633] (-) TimerEvent: {}
+[0.702131] (-) TimerEvent: {}
+[0.802552] (-) TimerEvent: {}
+[0.903004] (-) TimerEvent: {}
+[1.003450] (-) TimerEvent: {}
+[1.103889] (-) TimerEvent: {}
+[1.204350] (-) TimerEvent: {}
+[1.304795] (-) TimerEvent: {}
+[1.405877] (-) TimerEvent: {}
+[1.506454] (-) TimerEvent: {}
+[1.606927] (-) TimerEvent: {}
+[1.707308] (-) TimerEvent: {}
+[1.807732] (-) TimerEvent: {}
+[1.908225] (-) TimerEvent: {}
+[2.008899] (-) TimerEvent: {}
+[2.109415] (-) TimerEvent: {}
+[2.209875] (-) TimerEvent: {}
+[2.310365] (-) TimerEvent: {}
+[2.410810] (-) TimerEvent: {}
+[2.511215] (-) TimerEvent: {}
+[2.611667] (-) TimerEvent: {}
+[2.712089] (-) TimerEvent: {}
+[2.812497] (-) TimerEvent: {}
+[2.912944] (-) TimerEvent: {}
+[3.013386] (-) TimerEvent: {}
+[3.113862] (-) TimerEvent: {}
+[3.214359] (-) TimerEvent: {}
+[3.314803] (-) TimerEvent: {}
+[3.380756] (lerobot_ros2) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/lerobot_ros2', 'build', '--build-base', '/home/arik/ros2_ws/build/lerobot_ros2/build', 'install', '--record', '/home/arik/ros2_ws/build/lerobot_ros2/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arik/ros2_ws/src/lerobot_ros2', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'CONDA_PROMPT_MODIFIER': '(base)', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'arik', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'OLLAMA_API_KEY': 'a750379d9779461797c4f71947ec6e69.CKXGVMP5n0dHKOqx9s_ToMOF', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arik', 'CONDA_SHLVL': '1', 'OLDPWD': '/home/arik/ros2_ws/src', 'DESKTOP_SESSION': 'ubuntu-wayland', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '4407', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=4f8393c055dc3bd63e1e946f6a06b1c2', 'COLORTERM': 'truecolor', '_CE_M': '', '_CONDA_ROOT': '/home/arik/miniforge3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arik/ros2_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arik', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arik', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/home/arik/miniforge3/bin:/home/arik/miniforge3/condabin:/home/arik/.npm-global/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/arik/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arik:@/tmp/.ICE-unix/4407,unix/arik:/tmp/.ICE-unix/4407', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/812d5015_bf97_4c06_836c_efacac5008ea', 'GNOME_SETUP_DISPLAY': ':2', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MAMBA_ROOT_PREFIX': '/home/arik/miniforge3', 'DISPLAY': ':1', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu-wayland', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.8L56O3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.281', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'XML_CATALOG_FILES': 'file:///home/arik/miniforge3/etc/xml/catalog file:///etc/xml/catalog', 'AMENT_PREFIX_PATH': '/home/arik/ros2_ws/install/urc26_arm_description:/home/arik/ros2_ws/install/sllidar_ros2:/home/arik/ros2_ws/install/ros2_package_cpp:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/home/arik/ros2_ws/install/arm_ik_service:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/arik/miniforge3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu-wayland', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'CONDA_DEFAULT_ENV': 'base', '_CONDA_EXE': '/home/arik/miniforge3/bin/conda', 'MAMBA_EXE': '/home/arik/miniforge3/bin/mamba', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arik/ros2_ws/build/lerobot_ros2', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-wayland:/etc/xdg', 'CONDA_EXE': '/home/arik/miniforge3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=4f8393c055dc3bd63e1e946f6a06b1c2', 'XDG_DATA_DIRS': '/usr/share/ubuntu-wayland:/usr/share/gnome:/home/arik/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:/home/arik/ros2_ws/build/nav_test:/home/arik/ros2_ws/install/nav_test/lib/python3.12/site-packages:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:/home/arik/ros2_ws/build/joystick_udp:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:/home/arik/ros2_ws/build/camera_stream_ros2:/home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'CONDA_PREFIX': '/home/arik/miniforge3', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arik/ros2_ws/install/urc26_arm_description:/home/arik/ros2_ws/install/sllidar_ros2:/home/arik/ros2_ws/install/ros2_package_cpp:/home/arik/ros2_ws/install/diff_bot_sim:/home/arik/ros2_ws/install/arm_ik_service:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[3.414941] (-) TimerEvent: {}
+[3.515429] (-) TimerEvent: {}
+[3.615935] (-) TimerEvent: {}
+[3.716374] (-) TimerEvent: {}
+[3.816806] (-) TimerEvent: {}
+[3.917247] (-) TimerEvent: {}
+[4.017728] (-) TimerEvent: {}
+[4.118143] (-) TimerEvent: {}
+[4.218648] (-) TimerEvent: {}
+[4.319181] (-) TimerEvent: {}
+[4.419775] (-) TimerEvent: {}
+[4.520272] (-) TimerEvent: {}
+[4.571317] (lerobot_ros2) StdoutLine: {'line': b'running egg_info\n'}
+[4.620458] (-) TimerEvent: {}
+[4.670287] (lerobot_ros2) StdoutLine: {'line': b'writing ../../build/lerobot_ros2/lerobot_ros2.egg-info/PKG-INFO\n'}
+[4.671232] (lerobot_ros2) StdoutLine: {'line': b'writing dependency_links to ../../build/lerobot_ros2/lerobot_ros2.egg-info/dependency_links.txt\n'}
+[4.672382] (lerobot_ros2) StdoutLine: {'line': b'writing entry points to ../../build/lerobot_ros2/lerobot_ros2.egg-info/entry_points.txt\n'}
+[4.674180] (lerobot_ros2) StdoutLine: {'line': b'writing requirements to ../../build/lerobot_ros2/lerobot_ros2.egg-info/requires.txt\n'}
+[4.674520] (lerobot_ros2) StdoutLine: {'line': b'writing top-level names to ../../build/lerobot_ros2/lerobot_ros2.egg-info/top_level.txt\n'}
+[4.720617] (-) TimerEvent: {}
+[4.821099] (-) TimerEvent: {}
+[4.847724] (lerobot_ros2) StdoutLine: {'line': b"reading manifest file '../../build/lerobot_ros2/lerobot_ros2.egg-info/SOURCES.txt'\n"}
+[4.850463] (lerobot_ros2) StdoutLine: {'line': b"writing manifest file '../../build/lerobot_ros2/lerobot_ros2.egg-info/SOURCES.txt'\n"}
+[4.851086] (lerobot_ros2) StdoutLine: {'line': b'running build\n'}
+[4.851420] (lerobot_ros2) StdoutLine: {'line': b'running build_py\n'}
+[4.851786] (lerobot_ros2) StdoutLine: {'line': b'copying lerobot_ros2/leader_arm.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2\n'}
+[4.852213] (lerobot_ros2) StdoutLine: {'line': b'copying lerobot_ros2/__init__.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2\n'}
+[4.852546] (lerobot_ros2) StdoutLine: {'line': b'copying lerobot_ros2/lerobot_visualizer.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2\n'}
+[4.852813] (lerobot_ros2) StdoutLine: {'line': b'copying lerobot_ros2/lerobot_udp_tx.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2\n'}
+[4.853262] (lerobot_ros2) StdoutLine: {'line': b'copying lerobot_ros2/lerobot_calibrate.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2\n'}
+[4.853632] (lerobot_ros2) StdoutLine: {'line': b'copying lerobot_ros2/lerobot_publisher.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2\n'}
+[4.854439] (lerobot_ros2) StdoutLine: {'line': b'running install\n'}
+[4.874032] (lerobot_ros2) StdoutLine: {'line': b'running install_lib\n'}
+[4.921245] (-) TimerEvent: {}
+[4.966197] (lerobot_ros2) StdoutLine: {'line': b'running install_data\n'}
+[4.966966] (lerobot_ros2) StdoutLine: {'line': b'copying resource/lerobot_ros2 -> /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index/resource_index/packages\n'}
+[4.967396] (lerobot_ros2) StdoutLine: {'line': b'copying package.xml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2\n'}
+[4.967865] (lerobot_ros2) StdoutLine: {'line': b'copying launch/lerobot_publisher.launch.py -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/launch\n'}
+[4.968272] (lerobot_ros2) StdoutLine: {'line': b'copying config/rarm5_lerobot.yaml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/config\n'}
+[4.968635] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/design.xacro -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.968824] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/link_2.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.969181] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/link_1.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.969566] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/link_3.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.969932] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/link_4.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.970571] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/link_5.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.971226] (lerobot_ros2) StdoutLine: {'line': b'copying urdf/base_link.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf\n'}
+[4.971749] (lerobot_ros2) StdoutLine: {'line': b'running install_egg_info\n'}
+[5.021380] (-) TimerEvent: {}
+[5.060497] (lerobot_ros2) StdoutLine: {'line': b"removing '/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot_ros2-0.1.0-py3.12.egg-info' (and everything under it)\n"}
+[5.061390] (lerobot_ros2) StdoutLine: {'line': b'Copying ../../build/lerobot_ros2/lerobot_ros2.egg-info to /home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot_ros2-0.1.0-py3.12.egg-info\n'}
+[5.063788] (lerobot_ros2) StdoutLine: {'line': b'running install_scripts\n'}
+[5.121509] (-) TimerEvent: {}
+[5.221968] (-) TimerEvent: {}
+[5.322476] (-) TimerEvent: {}
+[5.422926] (-) TimerEvent: {}
+[5.523426] (-) TimerEvent: {}
+[5.596505] (lerobot_ros2) StdoutLine: {'line': b'Installing lerobot_calibrate script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2\n'}
+[5.597074] (lerobot_ros2) StdoutLine: {'line': b'Installing lerobot_publisher script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2\n'}
+[5.597607] (lerobot_ros2) StdoutLine: {'line': b'Installing lerobot_udp_tx script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2\n'}
+[5.597958] (lerobot_ros2) StdoutLine: {'line': b'Installing lerobot_visualizer script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2\n'}
+[5.598565] (lerobot_ros2) StdoutLine: {'line': b"writing list of installed files to '/home/arik/ros2_ws/build/lerobot_ros2/install.log'\n"}
+[5.623784] (-) TimerEvent: {}
+[5.679329] (lerobot_ros2) CommandEnded: {'returncode': 0}
+[5.707118] (lerobot_ros2) JobEnded: {'identifier': 'lerobot_ros2', 'rc': 0}
+[5.709192] (-) EventReactorShutdown: {}

@@ -1,0 +1,16 @@
+[6.160s] Invoking command in '/home/arik/ros2_ws/build/joystick_udp': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/joystick_udp/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/joystick_udp/build --no-deps symlink_data
+[7.771s] running develop
+[8.893s] running egg_info
+[8.972s] writing joystick_udp.egg-info/PKG-INFO
+[8.974s] writing dependency_links to joystick_udp.egg-info/dependency_links.txt
+[8.974s] writing entry points to joystick_udp.egg-info/entry_points.txt
+[8.975s] writing requirements to joystick_udp.egg-info/requires.txt
+[8.975s] writing top-level names to joystick_udp.egg-info/top_level.txt
+[9.171s] reading manifest file 'joystick_udp.egg-info/SOURCES.txt'
+[9.171s] writing manifest file 'joystick_udp.egg-info/SOURCES.txt'
+[9.430s] running build_ext
+[9.430s] Creating /home/arik/ros2_ws/install/joystick_udp/lib/python3.12/site-packages/joystick-udp.egg-link (link to .)
+[9.432s] Installing joystick_node script to /home/arik/ros2_ws/install/joystick_udp/lib/joystick_udp
+[9.433s] 
+[9.433s] Installed /home/arik/ros2_ws/build/joystick_udp
+[9.433s] running symlink_data

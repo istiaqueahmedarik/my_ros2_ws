@@ -1,0 +1,21 @@
+[0.051s] Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/arm_ik_service -- -j8 -l8
+[1.133s] Invoked command in '/home/arik/ros2_ws/build/arm_ik_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --build /home/arik/ros2_ws/build/arm_ik_service -- -j8 -l8
+[1.224s] Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/arm_ik_service
+[1.392s] -- Install configuration: ""
+[1.394s] -- Execute custom install script
+[1.394s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/package_run_dependencies/arm_ik_service
+[1.396s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/parent_prefix_path/arm_ik_service
+[1.397s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/ament_prefix_path.sh
+[1.397s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/ament_prefix_path.dsv
+[1.397s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/path.sh
+[1.397s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/path.dsv
+[1.397s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.bash
+[1.398s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.sh
+[1.398s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.zsh
+[1.398s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.dsv
+[1.398s] -- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.dsv
+[1.404s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/packages/arm_ik_service
+[1.405s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/cmake/arm_ik_serviceConfig.cmake
+[1.405s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/cmake/arm_ik_serviceConfig-version.cmake
+[1.405s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.xml
+[1.408s] Invoked command in '/home/arik/ros2_ws/build/arm_ik_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake --install /home/arik/ros2_ws/build/arm_ik_service

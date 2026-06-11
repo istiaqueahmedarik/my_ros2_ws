@@ -1,0 +1,1 @@
+/home/arik/ros2_ws/src/diff_bot_sim/launch/spawn_obstacle.launch.py

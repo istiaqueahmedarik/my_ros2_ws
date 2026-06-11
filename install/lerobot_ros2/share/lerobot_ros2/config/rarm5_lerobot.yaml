@@ -1,0 +1,122 @@
+# =============================================================================
+# LeRobot SO101 Configuration for rarm_5 (5-DOF Custom Arm)
+# =============================================================================
+#
+# The SO101 leader arm (physical) controls the rarm_5 URDF model.
+# There is NO physical follower arm — the arm model is driven in software.
+#
+# SO101 Motor IDs → rarm_5 URDF Joint Mapping:
+#   Motor 1 (shoulder_pan)   → joint_1 (base rotation, axis Y)
+#   Motor 2 (shoulder_lift)  → joint_2 (shoulder, axis -Y)
+#   Motor 3 (elbow_flex)     → joint_3 (elbow, axis X)
+#   Motor 4 (wrist_flex)     → joint_4 (wrist pitch, axis Z)
+#   Motor 5 (wrist_roll)     → joint_5 (wrist roll, axis X)
+#   Motor 6 (gripper)        → NOT USED (rarm_5 has no gripper)
+
+robot:
+  name: "rarm_5"
+  dof: 5
+  leader_type: "so101"    # SO101 physical arm (leader)
+  follower_type: "model"  # URDF model (no physical follower)
+
+# URDF model path
+model:
+  urdf_path: "urdf/arm/design.xacro"
+  mesh_dir: "urdf/arm"
+
+# Leader arm (SO101) — the ONLY physical hardware
+leader:
+  port: "/dev/ttyACM0"         # USB serial port (adjust for your system)
+  baudrate: 1000000            # STS3215 default baud rate
+  motors:
+    shoulder_pan:
+      id: 1
+      model: "sts3215"
+      homing_offset: 0
+      drive_mode: false
+    shoulder_lift:
+      id: 2
+      model: "sts3215"
+      homing_offset: 0
+      drive_mode: false
+    elbow_flex:
+      id: 3
+      model: "sts3215"
+      homing_offset: 0
+      drive_mode: false
+    wrist_flex:
+      id: 4
+      model: "sts3215"
+      homing_offset: 0
+      drive_mode: false
+    wrist_roll:
+      id: 5
+      model: "sts3215"
+      homing_offset: 0
+      drive_mode: false
+    gripper:
+      id: 6
+      model: "sts3215"
+      homing_offset: 0
+      drive_mode: false
+
+# Joint limits (from URDF — all continuous, but practical limits applied)
+joint_limits:
+  joint_1:
+    min_position: -180.0
+    max_position: 180.0
+    max_velocity: 1000.0
+  joint_2:
+    min_position: -180.0
+    max_position: 180.0
+    max_velocity: 1000.0
+  joint_3:
+    min_position: -180.0
+    max_position: 180.0
+    max_velocity: 1000.0
+  joint_4:
+    min_position: -180.0
+    max_position: 180.0
+    max_velocity: 1000.0
+  joint_5:
+    min_position: -180.0
+    max_position: 180.0
+    max_velocity: 1000.0
+
+# Joint mapping: leader (SO101) motor index → rarm_5 URDF joint name
+joint_mapping:
+  0: "joint_1"    # shoulder_pan  → base rotation
+  1: "joint_2"    # shoulder_lift → shoulder
+  2: "joint_3"    # elbow_flex    → elbow
+  3: "joint_4"    # wrist_flex    → wrist pitch
+  4: "joint_5"    # wrist_roll    → wrist roll
+  # 5: NONE       # gripper       → no mapping (rarm_5 has no gripper)
+
+# Direction/sign corrections per joint
+# Set to -1 if the model joint rotates opposite to the SO101 motor
+joint_signs:
+  joint_1: 1
+  joint_2: -1
+  joint_3: -1
+  joint_4: 1
+  joint_5: 1
+
+# Scaling factors (leader motor degrees → model joint degrees)
+# Adjust if the arm model has different proportions than the SO101
+joint_scales:
+  joint_1: 1.0
+  joint_2: 1.0
+  joint_3: 1.0
+  joint_4: 1.0
+  joint_5: 1.0
+
+# Model-side joint offsets (degrees)
+# These are applied after mapping/sign/scale so a calibrated SO101 compact
+# home pose maps to a folded rarm_5 pose instead of the URDF CAD zero pose.
+# Tune these if the visual home pose still does not match your physical leader.
+joint_offsets_deg:
+  joint_1: 0.0
+  joint_2: -90.0
+  joint_3: 30.0
+  joint_4: 0.0
+  joint_5: 0.0

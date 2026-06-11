@@ -1,0 +1,16 @@
+/home/arik/ros2_ws/install/ros2_package_cpp/lib/ros2_package_cpp/motor_bridge_1
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ament_index/resource_index/package_run_dependencies/ros2_package_cpp
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ament_index/resource_index/parent_prefix_path/ros2_package_cpp
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/ament_prefix_path.sh
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/ament_prefix_path.dsv
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/path.sh
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/path.dsv
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.bash
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.sh
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.zsh
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.dsv
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.dsv
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ament_index/resource_index/packages/ros2_package_cpp
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/cmake/ros2_package_cppConfig.cmake
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/cmake/ros2_package_cppConfig-version.cmake
+/home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.xml

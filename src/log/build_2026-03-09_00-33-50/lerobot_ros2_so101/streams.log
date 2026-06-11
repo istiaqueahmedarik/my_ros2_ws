@@ -1,0 +1,34 @@
+[0.667s] Invoking command in '/home/arik/ros2_ws/src/build/lerobot_ros2_so101': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/lerobot_ros2_so101 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/lerobot_ros2_so101
+[1.296s] -- The C compiler identification is GNU 13.3.0
+[1.296s] -- The CXX compiler identification is GNU 13.3.0
+[1.297s] -- Detecting C compiler ABI info
+[1.297s] -- Detecting C compiler ABI info - done
+[1.297s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.297s] -- Detecting C compile features
+[1.298s] -- Detecting C compile features - done
+[1.298s] -- Detecting CXX compiler ABI info
+[1.501s] -- Detecting CXX compiler ABI info - done
+[1.547s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.552s] -- Detecting CXX compile features
+[1.560s] -- Detecting CXX compile features - done
+[1.601s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.046s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter 
+[2.522s] -- Found rclpy: 7.1.9 (/opt/ros/jazzy/share/rclpy/cmake)
+[2.659s] Traceback (most recent call last):
+[2.669s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[2.670s]     from catkin_pkg.package import parse_package_string
+[2.670s] ModuleNotFoundError: No module named 'catkin_pkg'
+[2.684s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[2.684s]   execute_process(/home/arik/miniforge3/bin/python3
+[2.685s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[2.685s]   /home/arik/ros2_ws/src/lerobot_ros2_so101/package.xml
+[2.685s]   /home/arik/ros2_ws/src/build/lerobot_ros2_so101/ament_cmake_core/package.cmake)
+[2.686s]   returned error code 1
+[2.686s] Call Stack (most recent call first):
+[2.686s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[2.686s]   /opt/ros/jazzy/share/ament_cmake_python/cmake/ament_python_install_package.cmake:60 (ament_package_xml)
+[2.687s]   /opt/ros/jazzy/share/ament_cmake_python/cmake/ament_python_install_package.cmake:39 (_ament_cmake_python_install_package)
+[2.687s]   CMakeLists.txt:12 (ament_python_install_package)
+[2.687s] 
+[2.688s] [0m
+[2.688s] -- Configuring incomplete, errors occurred!

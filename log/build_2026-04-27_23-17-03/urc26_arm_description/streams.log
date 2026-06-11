@@ -1,0 +1,1 @@
+[0.039s] Invoking command in '/home/arik/ros2_ws/build/urc26_arm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/urc26_arm_description -- -j8 -l8

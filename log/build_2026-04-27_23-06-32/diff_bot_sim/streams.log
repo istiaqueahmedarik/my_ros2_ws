@@ -1,0 +1,29 @@
+[1.411s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[2.945s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[2.948s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim
+[3.455s] -- Install configuration: ""
+[3.458s] -- Execute custom install script
+[3.460s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/simulation.launch.py
+[3.472s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/spawn_obstacle.launch.py
+[3.482s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_params.yaml
+[3.495s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_view.rviz
+[3.503s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/urdf/diff_bot.urdf.xacro
+[3.513s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/worlds/nav_test_world.sdf
+[3.522s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_box/model.sdf
+[3.531s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_cylinder/model.sdf
+[3.542s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/lib/diff_bot_sim/spawn_obstacle.py
+[3.553s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/package_run_dependencies/diff_bot_sim
+[3.565s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/parent_prefix_path/diff_bot_sim
+[3.572s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.sh
+[3.580s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.dsv
+[3.586s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.sh
+[3.593s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.dsv
+[3.600s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.bash
+[3.610s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.sh
+[3.619s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.zsh
+[3.627s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.dsv
+[3.638s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.dsv
+[3.648s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/packages/diff_bot_sim
+[3.656s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig.cmake
+[3.664s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig-version.cmake
+[3.670s] -- Symlinking: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.xml

@@ -1,0 +1,35 @@
+-- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+-- Found geometry_msgs: 5.3.7 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+-- Configuring done (3.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/arik/ros2_ws/build/ros2_package_cpp
+[ 33%] [1m[32mLinking CXX executable motor_bridge_1[0m
+[100%] Built target motor_bridge_1
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/lib/ros2_package_cpp/motor_bridge_1
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ament_index/resource_index/package_run_dependencies/ros2_package_cpp
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ament_index/resource_index/parent_prefix_path/ros2_package_cpp
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/path.sh
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/environment/path.dsv
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.bash
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.sh
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.zsh
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/local_setup.dsv
+-- Symlinking: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.dsv
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ament_index/resource_index/packages/ros2_package_cpp
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/cmake/ros2_package_cppConfig.cmake
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/cmake/ros2_package_cppConfig-version.cmake
+-- Up-to-date symlink: /home/arik/ros2_ws/install/ros2_package_cpp/share/ros2_package_cpp/package.xml

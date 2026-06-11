@@ -1,0 +1,106 @@
+[0.131s] Invoking command in '/home/arik/ros2_ws/src/build/zed_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/zed_components
+[1.318s] -- The C compiler identification is GNU 13.3.0
+[1.318s] -- The CXX compiler identification is GNU 13.3.0
+[1.318s] -- Detecting C compiler ABI info
+[1.318s] -- Detecting C compiler ABI info - done
+[1.319s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.319s] -- Detecting C compile features
+[1.319s] -- Detecting C compile features - done
+[1.319s] -- Detecting CXX compiler ABI info
+[1.320s] -- Detecting CXX compiler ABI info - done
+[1.329s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.330s] -- Detecting CXX compile features
+[1.332s] -- Detecting CXX compile features - done
+[1.332s] -- Looking for sgemm_
+[1.332s] -- Looking for sgemm_ - not found
+[1.333s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.484s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.490s] -- Found Threads: TRUE  
+[1.915s] -- Looking for sgemm_
+[2.328s] -- Looking for sgemm_ - found
+[2.330s] -- Found BLAS: /usr/lib/x86_64-linux-gnu/libopenblas.so  
+[2.331s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:79 (find_package):
+[2.332s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[2.332s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[2.332s]   set the policy and suppress this warning.
+[2.333s] 
+[2.333s] Call Stack (most recent call first):
+[2.333s]   CMakeLists.txt:84 (find_package)
+[2.333s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.333s] [0m
+[2.458s] -- Found CUDA: /usr/local/cuda (found suitable version "13.0", minimum required is "13") 
+[2.461s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:84 (exec_program):
+[2.461s]   Policy CMP0153 is not set: The exec_program command should not be called.
+[2.461s]   Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+[2.462s]   command to set the policy and suppress this warning.
+[2.462s] 
+[2.462s]   Use execute_process() instead.
+[2.462s] Call Stack (most recent call first):
+[2.462s]   CMakeLists.txt:84 (find_package)
+[2.463s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.463s] [0m
+[2.474s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:85 (exec_program):
+[2.474s]   Policy CMP0153 is not set: The exec_program command should not be called.
+[2.475s]   Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+[2.475s]   command to set the policy and suppress this warning.
+[2.475s] 
+[2.475s]   Use execute_process() instead.
+[2.476s] Call Stack (most recent call first):
+[2.476s]   CMakeLists.txt:84 (find_package)
+[2.476s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.476s] [0m
+[2.483s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:101 (exec_program):
+[2.483s]   Policy CMP0153 is not set: The exec_program command should not be called.
+[2.483s]   Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+[2.483s]   command to set the policy and suppress this warning.
+[2.483s] 
+[2.484s]   Use execute_process() instead.
+[2.484s] Call Stack (most recent call first):
+[2.484s]   CMakeLists.txt:84 (find_package)
+[2.484s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.485s] [0m
+[2.497s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:121 (exec_program):
+[2.497s]   Policy CMP0153 is not set: The exec_program command should not be called.
+[2.497s]   Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+[2.498s]   command to set the policy and suppress this warning.
+[2.498s] 
+[2.498s]   Use execute_process() instead.
+[2.499s] Call Stack (most recent call first):
+[2.499s]   CMakeLists.txt:84 (find_package)
+[2.499s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.499s] [0m
+[2.856s] [33mCMake Warning (dev) at CMakeLists.txt:86 (exec_program):
+[2.856s]   Policy CMP0153 is not set: The exec_program command should not be called.
+[2.857s]   Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+[2.857s]   command to set the policy and suppress this warning.
+[2.857s] 
+[2.857s]   Use execute_process() instead.
+[2.857s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.858s] [0m
+[2.864s] [33mCMake Warning (dev) at CMakeLists.txt:91 (find_package):
+[2.864s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[2.864s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[2.865s]   set the policy and suppress this warning.
+[2.865s] 
+[2.865s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.865s] [0m
+[2.897s] -- Found CUDA: /usr/local/cuda (found version "13.0") 
+[2.914s] -- Found ament_cmake_auto: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+[3.324s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter 
+[3.772s] Traceback (most recent call last):
+[3.779s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[3.779s]     from catkin_pkg.package import parse_package_string
+[3.779s] ModuleNotFoundError: No module named 'catkin_pkg'
+[3.790s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[3.790s]   execute_process(/home/arik/miniforge3/bin/python3
+[3.790s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[3.790s]   /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components/package.xml
+[3.791s]   /home/arik/ros2_ws/src/build/zed_components/ament_cmake_core/package.cmake)
+[3.791s]   returned error code 1
+[3.791s] Call Stack (most recent call first):
+[3.791s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[3.791s]   /opt/ros/jazzy/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:42 (ament_package_xml)
+[3.791s]   CMakeLists.txt:120 (ament_auto_find_build_dependencies)
+[3.791s] 
+[3.792s] [0m
+[3.792s] -- Configuring incomplete, errors occurred!

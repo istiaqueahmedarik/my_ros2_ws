@@ -1,0 +1,27 @@
+[0.958s] Invoking command in '/home/arik/ros2_ws/src/autonomous_control': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_control build --build-base /home/arik/ros2_ws/build/autonomous_control/build install --record /home/arik/ros2_ws/build/autonomous_control/install.log --single-version-externally-managed install_data
+[1.242s] running egg_info
+[1.242s] creating ../../build/autonomous_control/autonomous_control.egg-info
+[1.271s] writing ../../build/autonomous_control/autonomous_control.egg-info/PKG-INFO
+[1.271s] writing dependency_links to ../../build/autonomous_control/autonomous_control.egg-info/dependency_links.txt
+[1.271s] writing entry points to ../../build/autonomous_control/autonomous_control.egg-info/entry_points.txt
+[1.271s] writing requirements to ../../build/autonomous_control/autonomous_control.egg-info/requires.txt
+[1.271s] writing top-level names to ../../build/autonomous_control/autonomous_control.egg-info/top_level.txt
+[1.272s] writing manifest file '../../build/autonomous_control/autonomous_control.egg-info/SOURCES.txt'
+[1.325s] reading manifest file '../../build/autonomous_control/autonomous_control.egg-info/SOURCES.txt'
+[1.325s] writing manifest file '../../build/autonomous_control/autonomous_control.egg-info/SOURCES.txt'
+[1.325s] running build
+[1.325s] running build_py
+[1.325s] copying joystick_udp_auto/__init__.py -> /home/arik/ros2_ws/build/autonomous_control/build/lib/joystick_udp_auto
+[1.325s] copying joystick_udp_auto/joystick.py -> /home/arik/ros2_ws/build/autonomous_control/build/lib/joystick_udp_auto
+[1.326s] running install
+[1.332s] running install_lib
+[1.356s] running install_data
+[1.356s] copying resource/autonomous_control -> /home/arik/ros2_ws/install/autonomous_control/share/ament_index/resource_index/packages
+[1.356s] creating /home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/launch
+[1.356s] copying launch/joystick_launch.py -> /home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/launch
+[1.356s] running install_egg_info
+[1.379s] Copying ../../build/autonomous_control/autonomous_control.egg-info to /home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/autonomous_control-1.0.0-py3.12.egg-info
+[1.380s] running install_scripts
+[1.508s] Installing joystick_node script to /home/arik/ros2_ws/install/autonomous_control/lib/autonomous_control
+[1.508s] writing list of installed files to '/home/arik/ros2_ws/build/autonomous_control/install.log'
+[1.542s] Invoked command in '/home/arik/ros2_ws/src/autonomous_control' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/autonomous_control build --build-base /home/arik/ros2_ws/build/autonomous_control/build install --record /home/arik/ros2_ws/build/autonomous_control/install.log --single-version-externally-managed install_data

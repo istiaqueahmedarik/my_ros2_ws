@@ -1,0 +1,20 @@
+[6.145s] Invoking command in '/home/arik/ros2_ws/build/autonomous_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/autonomous_control/build --no-deps symlink_data --force
+[8.051s] running develop
+[9.086s] running egg_info
+[9.181s] writing autonomous_control.egg-info/PKG-INFO
+[9.188s] writing dependency_links to autonomous_control.egg-info/dependency_links.txt
+[9.189s] writing entry points to autonomous_control.egg-info/entry_points.txt
+[9.195s] writing requirements to autonomous_control.egg-info/requires.txt
+[9.195s] writing top-level names to autonomous_control.egg-info/top_level.txt
+[9.416s] reading manifest file 'autonomous_control.egg-info/SOURCES.txt'
+[9.432s] writing manifest file 'autonomous_control.egg-info/SOURCES.txt'
+[9.752s] running build_ext
+[9.752s] Creating /home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/autonomous-control.egg-link (link to .)
+[9.753s] Installing joystick_node script to /home/arik/ros2_ws/install/autonomous_control/lib/autonomous_control
+[9.753s] 
+[9.753s] Installed /home/arik/ros2_ws/build/autonomous_control
+[9.753s] running symlink_data
+[9.754s] symbolically linking /home/arik/ros2_ws/build/autonomous_control/resource/autonomous_control -> /home/arik/ros2_ws/install/autonomous_control/share/ament_index/resource_index/packages
+[9.754s] symbolically linking /home/arik/ros2_ws/build/autonomous_control/package.xml -> /home/arik/ros2_ws/install/autonomous_control/share/autonomous_control
+[9.754s] symbolically linking /home/arik/ros2_ws/build/autonomous_control/launch/joystick_launch.py -> /home/arik/ros2_ws/install/autonomous_control/share/autonomous_control/launch
+[9.876s] Invoked command in '/home/arik/ros2_ws/build/autonomous_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/autonomous_control/build --no-deps symlink_data --force

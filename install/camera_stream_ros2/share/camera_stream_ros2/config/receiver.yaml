@@ -1,0 +1,39 @@
+# =============================================================================
+# receiver.yaml  –  camera_stream_ros2 receiver GUI configuration
+# =============================================================================
+#
+# Discovery modes
+# ---------------
+#   broadcast   Listen for broadcast UDP packets on the local subnet.
+#               listen_ip should be "0.0.0.0".
+#   unicast     Expect unicast packets from specific streamer IPs.
+#               Useful when broadcast is blocked by managed switches.
+#
+# =============================================================================
+
+discovery:
+  mode: broadcast               # broadcast | unicast
+  port: 5000                    # Must match streamer's discovery.port
+  listen_ip: "0.0.0.0"         # 0.0.0.0 = all interfaces
+
+  # Whitelist of streamer IPs – empty list accepts everyone.
+  # Fill this in if you want to reject stray packets from other devices.
+  allowed_ips: []
+  # allowed_ips:
+  #   - 192.168.1.50
+  #   - 192.168.1.51
+
+  # For unicast mode: list the streamer IPs to poll / accept from.
+  # streamer_ips:
+  #   - 192.168.1.50
+
+playback:
+  default_latency_ms: 0         # rtspsrc latency (0 = auto / lowest)
+  default_protocol: udp         # udp | tcp | udp+tcp
+  sync: false                   # sync=false removes A/V sync buffer (lower latency)
+  drop_late_frames: true
+
+ui:
+  initial_columns: 2            # number of grid columns on startup
+  theme: dark                   # dark | light
+  show_overlay_labels: true     # overlay camera name on each tile

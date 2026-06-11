@@ -1,0 +1,44 @@
+[1.204s] Invoking command in '/home/arik/ros2_ws/src/build/ros2_package_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/ros2_package_cpp -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/ros2_package_cpp
+[1.459s] -- The C compiler identification is GNU 13.3.0
+[1.641s] -- The CXX compiler identification is GNU 13.3.0
+[1.727s] -- Detecting C compiler ABI info
+[2.008s] -- Detecting C compiler ABI info - done
+[2.053s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.054s] -- Detecting C compile features
+[2.056s] -- Detecting C compile features - done
+[2.102s] -- Detecting CXX compiler ABI info
+[2.452s] -- Detecting CXX compiler ABI info - done
+[2.486s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.487s] -- Detecting CXX compile features
+[2.488s] -- Detecting CXX compile features - done
+[2.505s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.878s] -- Found Python3: /home/arik/miniforge3/bin/python3 (found version "3.13.12") found components: Interpreter 
+[3.298s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[3.543s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[3.603s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.692s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.786s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.068s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.084s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.322s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[4.377s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[4.432s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.673s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[4.718s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.815s] Traceback (most recent call last):
+[4.821s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[4.821s]     from catkin_pkg.package import parse_package_string
+[4.821s] ModuleNotFoundError: No module named 'catkin_pkg'
+[4.830s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[4.830s]   execute_process(/home/arik/miniforge3/bin/python3
+[4.830s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[4.830s]   /home/arik/ros2_ws/src/ros2_package_cpp/package.xml
+[4.831s]   /home/arik/ros2_ws/src/build/ros2_package_cpp/ament_cmake_core/package.cmake)
+[4.831s]   returned error code 1
+[4.831s] Call Stack (most recent call first):
+[4.831s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[4.831s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package.cmake:63 (ament_package_xml)
+[4.831s]   CMakeLists.txt:26 (ament_package)
+[4.831s] 
+[4.832s] [0m
+[4.832s] -- Configuring incomplete, errors occurred!

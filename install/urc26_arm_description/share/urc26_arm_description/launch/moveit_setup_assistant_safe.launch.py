@@ -1,0 +1,1 @@
+/home/arik/ros2_ws/src/urc26_arm_description/launch/moveit_setup_assistant_safe.launch.py

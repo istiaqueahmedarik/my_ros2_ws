@@ -1,0 +1,20 @@
+[1.400s] Invoking command in '/home/arik/ros2_ws/src/build/rviz_plugin_zed_od': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/joystick_udp:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/arik/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/src/install/rviz_plugin_zed_od
+[1.443s] -- Enabling tests requiring a display
+[1.443s] -- Found ament_cmake_auto: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+[2.144s] Traceback (most recent call last):
+[2.150s]   File "/opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py", line 22, in <module>
+[2.150s]     from catkin_pkg.package import parse_package_string
+[2.151s] ModuleNotFoundError: No module named 'catkin_pkg'
+[2.161s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:95 (message):
+[2.162s]   execute_process(/home/arik/miniforge3/bin/python3
+[2.162s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/package_xml_2_cmake.py
+[2.163s]   /home/arik/ros2_ws/src/zed-ros2-examples/rviz-plugin-zed-od/package.xml
+[2.163s]   /home/arik/ros2_ws/src/build/rviz_plugin_zed_od/ament_cmake_core/package.cmake)
+[2.164s]   returned error code 1
+[2.164s] Call Stack (most recent call first):
+[2.164s]   /opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_package_xml.cmake:49 (_ament_package_xml)
+[2.165s]   /opt/ros/jazzy/share/ament_cmake_auto/cmake/ament_auto_find_build_dependencies.cmake:42 (ament_package_xml)
+[2.166s]   CMakeLists.txt:101 (ament_auto_find_build_dependencies)
+[2.166s] 
+[2.166s] [0m
+[2.167s] -- Configuring incomplete, errors occurred!

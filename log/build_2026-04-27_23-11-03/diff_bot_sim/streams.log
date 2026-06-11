@@ -1,0 +1,46 @@
+[1.291s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/diff_bot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/diff_bot_sim
+[3.218s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[3.218s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.218s] -- Configuring done (0.8s)
+[3.218s] -- Generating done (0.0s)
+[3.219s] -- Build files have been written to: /home/arik/ros2_ws/build/diff_bot_sim
+[3.220s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[3.221s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[3.221s]   CMake.
+[3.221s] 
+[3.221s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[3.222s]   to tell CMake that the project requires at least <min> but has been updated
+[3.222s]   to work with policies introduced by <max> or earlier.
+[3.222s] 
+[3.222s] [0m
+[3.223s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/diff_bot_sim -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/diff_bot_sim
+[3.225s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[3.780s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/diff_bot_sim -- -j8 -l8
+[4.371s] Invoking command in '/home/arik/ros2_ws/build/diff_bot_sim': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim
+[4.978s] -- Install configuration: ""
+[4.979s] -- Execute custom install script
+[4.979s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/simulation.launch.py
+[4.979s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/launch/spawn_obstacle.launch.py
+[4.980s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_params.yaml
+[4.980s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/config/nav2_view.rviz
+[4.981s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/urdf/diff_bot.urdf.xacro
+[4.983s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/worlds/nav_test_world.sdf
+[4.984s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_box/model.sdf
+[4.986s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/models/obstacle_cylinder/model.sdf
+[4.987s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/lib/diff_bot_sim/spawn_obstacle.py
+[4.988s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/package_run_dependencies/diff_bot_sim
+[4.989s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/parent_prefix_path/diff_bot_sim
+[4.990s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.sh
+[4.990s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/ament_prefix_path.dsv
+[4.991s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.sh
+[4.992s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/environment/path.dsv
+[4.992s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.bash
+[4.992s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.sh
+[4.993s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.zsh
+[4.993s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/local_setup.dsv
+[4.993s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.dsv
+[4.993s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/ament_index/resource_index/packages/diff_bot_sim
+[4.997s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig.cmake
+[4.997s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/cmake/diff_bot_simConfig-version.cmake
+[4.997s] -- Up-to-date symlink: /home/arik/ros2_ws/install/diff_bot_sim/share/diff_bot_sim/package.xml
+[5.046s] Invoked command in '/home/arik/ros2_ws/build/diff_bot_sim' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/diff_bot_sim

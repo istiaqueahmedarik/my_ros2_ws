@@ -1,0 +1,75 @@
+running develop
+Removing /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera-stream-ros2.egg-link (link to .)
+running egg_info
+writing ../../build/camera_stream_ros2/camera_stream_ros2.egg-info/PKG-INFO
+writing dependency_links to ../../build/camera_stream_ros2/camera_stream_ros2.egg-info/dependency_links.txt
+writing entry points to ../../build/camera_stream_ros2/camera_stream_ros2.egg-info/entry_points.txt
+writing requirements to ../../build/camera_stream_ros2/camera_stream_ros2.egg-info/requires.txt
+writing top-level names to ../../build/camera_stream_ros2/camera_stream_ros2.egg-info/top_level.txt
+reading manifest file '../../build/camera_stream_ros2/camera_stream_ros2.egg-info/SOURCES.txt'
+writing manifest file '../../build/camera_stream_ros2/camera_stream_ros2.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/arik/ros2_ws/build/camera_stream_ros2/build
+creating /home/arik/ros2_ws/build/camera_stream_ros2/build/lib
+creating /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2
+copying camera_stream_ros2/__init__.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2
+creating /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/__init__.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/discovery.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/encoders.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/rtsp_server.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/v4l2_scanner.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/config_loader.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+copying camera_stream_ros2/modules/ros_bridge.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules
+creating /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/gui
+copying camera_stream_ros2/gui/__init__.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/gui
+copying camera_stream_ros2/gui/app.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/gui
+creating /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes
+copying camera_stream_ros2/nodes/receiver_node.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes
+copying camera_stream_ros2/nodes/__init__.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes
+copying camera_stream_ros2/nodes/streamer_node.py -> /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes
+running install
+running install_lib
+creating /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/__init__.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2
+creating /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/__init__.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/discovery.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/encoders.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/rtsp_server.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/v4l2_scanner.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/config_loader.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/modules/ros_bridge.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules
+creating /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/gui
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/gui/__init__.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/gui
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/gui/app.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/gui
+creating /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes/receiver_node.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes/__init__.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes
+copying /home/arik/ros2_ws/build/camera_stream_ros2/build/lib/camera_stream_ros2/nodes/streamer_node.py -> /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/discovery.py to discovery.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/encoders.py to encoders.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/rtsp_server.py to rtsp_server.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/v4l2_scanner.py to v4l2_scanner.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/config_loader.py to config_loader.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/modules/ros_bridge.py to ros_bridge.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/gui/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/gui/app.py to app.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes/receiver_node.py to receiver_node.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2/nodes/streamer_node.py to streamer_node.cpython-312.pyc
+running install_data
+copying resource/camera_stream_ros2 -> /home/arik/ros2_ws/install/camera_stream_ros2/share/ament_index/resource_index/packages
+copying package.xml -> /home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2
+copying config/cameras.yaml -> /home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/config
+copying config/receiver.yaml -> /home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/config
+copying launch/streamer.launch.py -> /home/arik/ros2_ws/install/camera_stream_ros2/share/camera_stream_ros2/launch
+running install_egg_info
+Copying ../../build/camera_stream_ros2/camera_stream_ros2.egg-info to /home/arik/ros2_ws/install/camera_stream_ros2/lib/python3.12/site-packages/camera_stream_ros2-1.0.0-py3.12.egg-info
+running install_scripts
+Installing receiver script to /home/arik/ros2_ws/install/camera_stream_ros2/lib/camera_stream_ros2
+Installing streamer script to /home/arik/ros2_ws/install/camera_stream_ros2/lib/camera_stream_ros2
+writing list of installed files to '/home/arik/ros2_ws/build/camera_stream_ros2/install.log'

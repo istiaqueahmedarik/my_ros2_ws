@@ -1,0 +1,21 @@
+[0.129s] Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/arm_ik_service -- -j8 -l8
+[2.849s] Invoked command in '/home/arik/ros2_ws/build/arm_ik_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/arm_ik_service -- -j8 -l8
+[3.120s] Invoking command in '/home/arik/ros2_ws/build/arm_ik_service': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/arm_ik_service
+[3.685s] -- Install configuration: ""
+[3.686s] -- Execute custom install script
+[3.686s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/package_run_dependencies/arm_ik_service
+[3.688s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/parent_prefix_path/arm_ik_service
+[3.689s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/ament_prefix_path.sh
+[3.690s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/ament_prefix_path.dsv
+[3.691s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/path.sh
+[3.693s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/environment/path.dsv
+[3.693s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.bash
+[3.694s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.sh
+[3.694s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.zsh
+[3.694s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/local_setup.dsv
+[3.694s] -- Symlinking: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.dsv
+[3.699s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/ament_index/resource_index/packages/arm_ik_service
+[3.699s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/cmake/arm_ik_serviceConfig.cmake
+[3.703s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/cmake/arm_ik_serviceConfig-version.cmake
+[3.704s] -- Up-to-date symlink: /home/arik/ros2_ws/install/arm_ik_service/share/arm_ik_service/package.xml
+[3.746s] Invoked command in '/home/arik/ros2_ws/build/arm_ik_service' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/arm_ik_service

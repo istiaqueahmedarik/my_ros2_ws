@@ -1,0 +1,52 @@
+[0.035s] Invoking command in '/home/arik/ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/sllidar_ros2 -- -j8 -l8
+[0.827s] [ 10%] Built target sllidar_client
+[0.840s] [100%] Built target sllidar_node
+[0.856s] Invoked command in '/home/arik/ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --build /home/arik/ros2_ws/build/sllidar_ros2 -- -j8 -l8
+[0.857s] Invoking command in '/home/arik/ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/sllidar_ros2
+[1.418s] -- Install configuration: ""
+[1.420s] -- Execute custom install script
+[1.421s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py
+[1.422s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py
+[1.423s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py
+[1.424s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py
+[1.425s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py
+[1.425s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py
+[1.426s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py
+[1.427s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py
+[1.428s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py
+[1.429s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py
+[1.429s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py
+[1.430s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py
+[1.431s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py
+[1.432s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py
+[1.432s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py
+[1.433s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py
+[1.434s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py
+[1.435s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py
+[1.435s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py
+[1.436s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py
+[1.437s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py
+[1.437s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py
+[1.438s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py
+[1.440s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py
+[1.440s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz
+[1.441s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node
+[1.442s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client
+[1.443s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2
+[1.444s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2
+[1.446s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh
+[1.446s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv
+[1.447s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh
+[1.448s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv
+[1.449s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash
+[1.450s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh
+[1.451s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh
+[1.453s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv
+[1.454s] -- Symlinking: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv
+[1.463s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2
+[1.464s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.465s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.466s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake
+[1.466s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake
+[1.473s] -- Up-to-date symlink: /home/arik/ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.xml
+[1.474s] Invoked command in '/home/arik/ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake --install /home/arik/ros2_ws/build/sllidar_ros2

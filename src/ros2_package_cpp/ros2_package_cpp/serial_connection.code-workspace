@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "teensy_serial_package",
+			"path": "../../../../Documents/PlatformIO/Projects/teensy_serial_package"
+		}
+	],
+	"settings": {}
+}

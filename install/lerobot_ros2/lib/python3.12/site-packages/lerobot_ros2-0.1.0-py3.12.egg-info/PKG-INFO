@@ -1,0 +1,10 @@
+Metadata-Version: 2.1
+Name: lerobot_ros2
+Version: 0.1.0
+Summary: ROS2 LeRobot SO101 leader arm publisher
+Maintainer: user
+Maintainer-email: user@todo.com
+License: MIT
+Requires-Dist: setuptools
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: pyyaml>=6.0

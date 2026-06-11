@@ -1,0 +1,17 @@
+[5.974s] Invoking command in '/home/arik/ros2_ws/build/autonomous_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/autonomous_control/build --no-deps symlink_data
+[7.092s] running develop
+[7.932s] running egg_info
+[8.034s] writing autonomous_control.egg-info/PKG-INFO
+[8.035s] writing dependency_links to autonomous_control.egg-info/dependency_links.txt
+[8.038s] writing entry points to autonomous_control.egg-info/entry_points.txt
+[8.038s] writing requirements to autonomous_control.egg-info/requires.txt
+[8.041s] writing top-level names to autonomous_control.egg-info/top_level.txt
+[8.246s] reading manifest file 'autonomous_control.egg-info/SOURCES.txt'
+[8.249s] writing manifest file 'autonomous_control.egg-info/SOURCES.txt'
+[8.507s] running build_ext
+[8.508s] Creating /home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages/autonomous-control.egg-link (link to .)
+[8.510s] Installing joystick_node script to /home/arik/ros2_ws/install/autonomous_control/lib/autonomous_control
+[8.511s] 
+[8.511s] Installed /home/arik/ros2_ws/build/autonomous_control
+[8.512s] running symlink_data
+[8.626s] Invoked command in '/home/arik/ros2_ws/build/autonomous_control' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/autonomous_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/autonomous_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/arik/ros2_ws/build/autonomous_control/build --no-deps symlink_data

@@ -1,0 +1,41 @@
+[2.804s] Invoking command in '/home/arik/ros2_ws/src/lerobot_ros2': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lerobot_ros2 build --build-base /home/arik/ros2_ws/build/lerobot_ros2/build install --record /home/arik/ros2_ws/build/lerobot_ros2/install.log --single-version-externally-managed install_data
+[3.273s] running egg_info
+[3.311s] writing ../../build/lerobot_ros2/lerobot_ros2.egg-info/PKG-INFO
+[3.312s] writing dependency_links to ../../build/lerobot_ros2/lerobot_ros2.egg-info/dependency_links.txt
+[3.313s] writing entry points to ../../build/lerobot_ros2/lerobot_ros2.egg-info/entry_points.txt
+[3.313s] writing requirements to ../../build/lerobot_ros2/lerobot_ros2.egg-info/requires.txt
+[3.313s] writing top-level names to ../../build/lerobot_ros2/lerobot_ros2.egg-info/top_level.txt
+[3.390s] reading manifest file '../../build/lerobot_ros2/lerobot_ros2.egg-info/SOURCES.txt'
+[3.393s] writing manifest file '../../build/lerobot_ros2/lerobot_ros2.egg-info/SOURCES.txt'
+[3.393s] running build
+[3.393s] running build_py
+[3.395s] copying lerobot_ros2/leader_arm.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+[3.396s] copying lerobot_ros2/__init__.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+[3.396s] copying lerobot_ros2/lerobot_visualizer.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+[3.397s] copying lerobot_ros2/lerobot_udp_tx.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+[3.398s] copying lerobot_ros2/lerobot_calibrate.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+[3.399s] copying lerobot_ros2/lerobot_publisher.py -> /home/arik/ros2_ws/build/lerobot_ros2/build/lib/lerobot_ros2
+[3.399s] running install
+[3.412s] running install_lib
+[3.454s] running install_data
+[3.454s] copying resource/lerobot_ros2 -> /home/arik/ros2_ws/install/lerobot_ros2/share/ament_index/resource_index/packages
+[3.456s] copying package.xml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2
+[3.457s] copying launch/lerobot_publisher.launch.py -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/launch
+[3.458s] copying config/rarm5_lerobot.yaml -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/config
+[3.458s] copying urdf/design.xacro -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.459s] copying urdf/link_2.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.460s] copying urdf/link_1.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.461s] copying urdf/link_3.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.462s] copying urdf/link_4.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.463s] copying urdf/link_5.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.464s] copying urdf/base_link.STL -> /home/arik/ros2_ws/install/lerobot_ros2/share/lerobot_ros2/urdf
+[3.465s] running install_egg_info
+[3.510s] removing '/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot_ros2-0.1.0-py3.12.egg-info' (and everything under it)
+[3.513s] Copying ../../build/lerobot_ros2/lerobot_ros2.egg-info to /home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages/lerobot_ros2-0.1.0-py3.12.egg-info
+[3.517s] running install_scripts
+[3.790s] Installing lerobot_calibrate script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[3.791s] Installing lerobot_publisher script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[3.791s] Installing lerobot_udp_tx script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[3.791s] Installing lerobot_visualizer script to /home/arik/ros2_ws/install/lerobot_ros2/lib/lerobot_ros2
+[3.792s] writing list of installed files to '/home/arik/ros2_ws/build/lerobot_ros2/install.log'
+[3.863s] Invoked command in '/home/arik/ros2_ws/src/lerobot_ros2' returned '0': CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/arik/ros2_ws/build/lerobot_ros2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arik/ros2_ws/install/lerobot_ros2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lerobot_ros2 build --build-base /home/arik/ros2_ws/build/lerobot_ros2/build install --record /home/arik/ros2_ws/build/lerobot_ros2/install.log --single-version-externally-managed install_data

@@ -1,0 +1,31 @@
+[0.109s] Invoking command in '/home/arik/ros2_ws/build/zed_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/zed_components
+[2.048s] -- Configuring incomplete, errors occurred!
+[2.049s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[2.049s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[2.049s]   CMake.
+[2.049s] 
+[2.049s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[2.050s]   to tell CMake that the project requires at least <min> but has been updated
+[2.050s]   to work with policies introduced by <max> or earlier.
+[2.050s] 
+[2.050s] [0m
+[2.050s] [33mCMake Warning (dev) at /usr/local/zed/zed-config.cmake:79 (find_package):
+[2.050s]   Policy CMP0146 is not set: The FindCUDA module is removed.  Run "cmake
+[2.050s]   --help-policy CMP0146" for policy details.  Use the cmake_policy command to
+[2.051s]   set the policy and suppress this warning.
+[2.051s] 
+[2.051s] Call Stack (most recent call first):
+[2.051s]   CMakeLists.txt:84 (find_package)
+[2.051s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.051s] [0m
+[2.051s] [31mCMake Error at /home/arik/.local/lib/python3.12/site-packages/cmake/data/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake:227 (message):
+[2.052s]   Could NOT find CUDA (missing: CUDA_NVCC_EXECUTABLE CUDA_INCLUDE_DIRS
+[2.052s]   CUDA_CUDART_LIBRARY) (Required is at least version "13")
+[2.052s] Call Stack (most recent call first):
+[2.053s]   /home/arik/.local/lib/python3.12/site-packages/cmake/data/share/cmake-4.1/Modules/FindPackageHandleStandardArgs.cmake:591 (_FPHSA_FAILURE_MESSAGE)
+[2.053s]   /home/arik/.local/lib/python3.12/site-packages/cmake/data/share/cmake-4.1/Modules/FindCUDA.cmake:1297 (find_package_handle_standard_args)
+[2.053s]   /usr/local/zed/zed-config.cmake:79 (find_package)
+[2.053s]   CMakeLists.txt:84 (find_package)
+[2.053s] 
+[2.053s] [0m
+[2.621s] Invoked command in '/home/arik/ros2_ws/build/zed_components' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/zed-ros2-wrapper/zed_components -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/zed_components

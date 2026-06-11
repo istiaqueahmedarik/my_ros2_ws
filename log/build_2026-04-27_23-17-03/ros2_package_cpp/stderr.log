@@ -1,0 +1,4 @@
+[01m[K/home/arik/ros2_ws/src/ros2_package_cpp/src/motor_bridge_1.cpp:[m[K In member function ‘[01m[Kvoid MotorBridge::[01;32m[Klistener_callback[m[K(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/arik/ros2_ws/src/ros2_package_cpp/src/motor_bridge_1.cpp:25:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kwheel_radius[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   25 |         double [01;35m[Kwheel_radius[m[K = 0.30; // meters
+      |                [01;35m[K^~~~~~~~~~~~[m[K

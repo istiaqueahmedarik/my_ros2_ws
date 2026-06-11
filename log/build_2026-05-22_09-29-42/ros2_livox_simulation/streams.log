@@ -1,0 +1,267 @@
+[1.187s] Invoking command in '/home/arik/ros2_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation
+[1.351s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[1.352s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[1.352s]   CMake.
+[1.352s] 
+[1.352s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[1.352s]   to tell CMake that the project requires at least <min> but has been updated
+[1.352s]   to work with policies introduced by <max> or earlier.
+[1.353s] 
+[1.353s] [0m
+[1.373s] -- Found ament_cmake: 2.5.6 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.013s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.033s] -- Found rclcpp: 28.1.18 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.094s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.107s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.129s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.159s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.261s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.263s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.378s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.498s] -- Found std_msgs: 5.3.7 (/opt/ros/jazzy/share/std_msgs/cmake)
+[2.523s] -- Looking for gz-sim8 -- found version 8.11.0
+[2.550s] -- Searching for dependencies of gz-sim8
+[2.552s] -- Looking for sdformat14 -- found version 14.9.0
+[2.552s] -- Searching for dependencies of sdformat14
+[2.559s] -- Checking for module 'tinyxml2'
+[2.596s] --   Found tinyxml2, version 10.0.0
+[2.642s] -- Looking for gz-math7 -- found version 7.5.2
+[2.643s] -- Searching for dependencies of gz-math7
+[2.643s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.643s] -- Searching for dependencies of gz-utils2
+[2.647s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.647s] -- Searching for dependencies of gz-utils2
+[2.647s] -- Searching for <gz-utils2> component [cli]
+[2.648s] -- Looking for gz-utils2-cli -- found version 2.2.1
+[2.648s] -- Searching for dependencies of gz-utils2-cli
+[2.652s] -- Looking for gz-plugin2 -- found version 2.0.4
+[2.652s] -- Searching for dependencies of gz-plugin2
+[2.653s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.654s] -- Searching for <gz-plugin2> component [loader]
+[2.655s] -- Looking for gz-plugin2-loader -- found version 2.0.4
+[2.656s] -- Searching for dependencies of gz-plugin2-loader
+[2.657s] -- Searching for <gz-plugin2> component [register]
+[2.657s] -- Looking for gz-plugin2-register -- found version 2.0.4
+[2.658s] -- Searching for dependencies of gz-plugin2-register
+[2.660s] -- Looking for gz-transport13 -- found version 13.5.0
+[2.660s] -- Searching for dependencies of gz-transport13
+[2.740s] -- Checking for module 'uuid'
+[2.768s] --   Found uuid, version 2.39.3
+[2.818s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.820s] -- Looking for gz-msgs10 -- found version 10.3.2
+[2.820s] -- Searching for dependencies of gz-msgs10
+[2.841s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.843s] -- Looking for gz-math7 -- found version 7.5.2
+[2.856s] -- Searching for <gz-transport13> component [log]
+[2.856s] -- Looking for gz-transport13-log -- found version 13.5.0
+[2.857s] -- Searching for dependencies of gz-transport13-log
+[2.858s] -- Searching for <gz-transport13> component [parameters]
+[2.859s] -- Looking for gz-transport13-parameters -- found version 13.5.0
+[2.859s] -- Searching for dependencies of gz-transport13-parameters
+[2.860s] -- Looking for gz-msgs10 -- found version 10.3.2
+[2.862s] -- Looking for gz-common5 -- found version 5.8.0
+[2.862s] -- Searching for dependencies of gz-common5
+[2.863s] -- Looking for gz-utils2 -- found version 2.2.1
+[2.863s] -- Looking for dlfcn.h - found
+[2.863s] -- Looking for libdl - found
+[2.876s] -- Searching for <gz-common5> component [av]
+[2.877s] -- Looking for gz-common5-av -- found version 5.8.0
+[2.878s] -- Searching for dependencies of gz-common5-av
+[2.882s] -- Checking for module 'libswscale'
+[2.903s] --   Found libswscale, version 7.5.100
+[2.945s] -- Checking for module 'libavdevice >= 56.4.100'
+[2.959s] --   Found libavdevice, version 60.3.100
+[3.005s] -- Checking for module 'libavformat'
+[3.017s] --   Found libavformat, version 60.16.100
+[3.049s] -- Checking for module 'libavcodec'
+[3.061s] --   Found libavcodec, version 60.31.102
+[3.097s] -- Checking for module 'libavutil'
+[3.109s] --   Found libavutil, version 58.29.100
+[3.134s] -- Searching for <gz-common5> component [events]
+[3.135s] -- Looking for gz-common5-events -- found version 5.8.0
+[3.135s] -- Searching for dependencies of gz-common5-events
+[3.136s] -- Looking for gz-math7 -- found version 7.5.2
+[3.137s] -- Searching for <gz-common5> component [graphics]
+[3.137s] -- Looking for gz-common5-graphics -- found version 5.8.0
+[3.138s] -- Searching for dependencies of gz-common5-graphics
+[3.138s] -- Looking for gz-math7 -- found version 7.5.2
+[3.141s] -- Searching for <gz-common5> component [io]
+[3.142s] -- Looking for gz-common5-io -- found version 5.8.0
+[3.142s] -- Searching for dependencies of gz-common5-io
+[3.143s] -- Searching for <gz-common5> component [profiler]
+[3.144s] -- Looking for gz-common5-profiler -- found version 5.8.0
+[3.144s] -- Searching for dependencies of gz-common5-profiler
+[3.146s] -- Looking for gz-fuel_tools9 -- found version 9.1.1
+[3.146s] -- Searching for dependencies of gz-fuel_tools9
+[3.205s] -- Checking for module 'jsoncpp'
+[3.236s] --   Found jsoncpp, version 1.9.5
+[3.314s] -- Checking for module 'yaml-0.1'
+[3.338s] --   Found yaml-0.1, version 0.2.5
+[3.391s] -- Checking for module 'libzip'
+[3.410s] --   Found libzip, version 1.7.3
+[3.453s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.454s] -- Looking for gz-common5 -- found version 5.8.0
+[3.455s] -- Searching for dependencies of gz-common5
+[3.455s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.456s] -- Looking for dlfcn.h - found
+[3.456s] -- Looking for libdl - found
+[3.470s] -- Searching for <gz-common5> component [testing]
+[3.475s] -- Looking for gz-common5-testing -- found version 5.8.0
+[3.475s] -- Searching for dependencies of gz-common5-testing
+[3.478s] -- Looking for gz-math7 -- found version 7.5.2
+[3.479s] -- Looking for gz-msgs10 -- found version 10.3.2
+[3.492s] -- Looking for gz-gui8 -- found version 8.4.0
+[3.493s] -- Searching for dependencies of gz-gui8
+[3.578s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.581s] -- Looking for gz-math7 -- found version 7.5.2
+[3.582s] -- Looking for gz-common5 -- found version 5.8.0
+[3.585s] -- Looking for gz-plugin2 -- found version 2.0.4
+[3.586s] -- Looking for gz-transport13 -- found version 13.5.0
+[3.589s] -- Looking for gz-rendering8 -- found version 8.2.3
+[3.590s] -- Searching for dependencies of gz-rendering8
+[3.591s] -- Looking for gz-math7 -- found version 7.5.2
+[3.591s] -- Searching for dependencies of gz-math7
+[3.592s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.592s] -- Searching for <gz-math7> component [eigen3]
+[3.595s] -- Looking for gz-math7-eigen3 -- found version 7.5.2
+[3.595s] -- Searching for dependencies of gz-math7-eigen3
+[3.602s] -- Looking for gz-common5 -- found version 5.8.0
+[3.602s] -- Searching for dependencies of gz-common5
+[3.602s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.604s] -- Looking for dlfcn.h - found
+[3.605s] -- Looking for libdl - found
+[3.620s] -- Searching for <gz-common5> component [graphics]
+[3.620s] -- Searching for <gz-common5> component [events]
+[3.620s] -- Searching for <gz-common5> component [geospatial]
+[3.623s] -- Looking for gz-common5-geospatial -- found version 5.8.0
+[3.623s] -- Searching for dependencies of gz-common5-geospatial
+[3.623s] -- Looking for gz-math7 -- found version 7.5.2
+[3.623s] -- Looking for gz-common5 -- found version 5.8.0
+[3.630s] -- Looking for gz-plugin2 -- found version 2.0.4
+[3.630s] -- Searching for dependencies of gz-plugin2
+[3.630s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.631s] -- Searching for <gz-plugin2> component [all]
+[3.633s] -- Looking for all libraries of gz-plugin2 -- found version 2.0.4
+[3.633s] -- Looking for gz-plugin2 -- found version 2.0.4
+[3.635s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.643s] -- Looking for gz-msgs10 -- found version 10.3.2
+[3.722s] -- Looking for gz-physics7 -- found version 7.6.0
+[3.724s] -- Searching for dependencies of gz-physics7
+[3.724s] -- Looking for gz-common5 -- found version 5.8.0
+[3.724s] -- Looking for gz-math7 -- found version 7.5.2
+[3.725s] -- Looking for gz-plugin2 -- found version 2.0.4
+[3.726s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.729s] -- Searching for <gz-physics7> component [heightmap]
+[3.733s] -- Looking for gz-physics7-heightmap -- found version 7.6.0
+[3.733s] -- Searching for dependencies of gz-physics7-heightmap
+[3.733s] -- Looking for gz-common5 -- found version 5.8.0
+[3.733s] -- Searching for <gz-physics7> component [mesh]
+[3.734s] -- Looking for gz-physics7-mesh -- found version 7.6.0
+[3.734s] -- Searching for dependencies of gz-physics7-mesh
+[3.735s] -- Looking for gz-common5 -- found version 5.8.0
+[3.736s] -- Searching for <gz-physics7> component [sdf]
+[3.737s] -- Looking for gz-physics7-sdf -- found version 7.6.0
+[3.738s] -- Searching for dependencies of gz-physics7-sdf
+[3.738s] -- Looking for sdformat14 -- found version 14.9.0
+[3.741s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.741s] -- Searching for dependencies of gz-sensors8
+[3.775s] -- Looking for gz-math7 -- found version 7.5.2
+[3.776s] -- Looking for gz-common5 -- found version 5.8.0
+[3.777s] -- Looking for gz-transport13 -- found version 13.5.0
+[3.777s] -- Looking for gz-rendering8 -- found version 8.2.3
+[3.777s] -- Looking for gz-msgs10 -- found version 10.3.2
+[3.777s] -- Looking for sdformat14 -- found version 14.9.0
+[3.779s] -- Searching for <gz-sensors8> component [air_pressure]
+[3.780s] -- Looking for gz-sensors8-air_pressure -- found version 8.2.2
+[3.780s] -- Searching for dependencies of gz-sensors8-air_pressure
+[3.780s] -- Searching for <gz-sensors8> component [air_speed]
+[3.786s] -- Looking for gz-sensors8-air_speed -- found version 8.2.2
+[3.786s] -- Searching for dependencies of gz-sensors8-air_speed
+[3.787s] -- Searching for <gz-sensors8> component [altimeter]
+[3.787s] -- Looking for gz-sensors8-altimeter -- found version 8.2.2
+[3.787s] -- Searching for dependencies of gz-sensors8-altimeter
+[3.787s] -- Searching for <gz-sensors8> component [imu]
+[3.788s] -- Looking for gz-sensors8-imu -- found version 8.2.2
+[3.788s] -- Searching for dependencies of gz-sensors8-imu
+[3.790s] -- Searching for <gz-sensors8> component [force_torque]
+[3.791s] -- Looking for gz-sensors8-force_torque -- found version 8.2.2
+[3.792s] -- Searching for dependencies of gz-sensors8-force_torque
+[3.793s] -- Searching for <gz-sensors8> component [logical_camera]
+[3.794s] -- Looking for gz-sensors8-logical_camera -- found version 8.2.2
+[3.795s] -- Searching for dependencies of gz-sensors8-logical_camera
+[3.796s] -- Searching for <gz-sensors8> component [magnetometer]
+[3.797s] -- Looking for gz-sensors8-magnetometer -- found version 8.2.2
+[3.798s] -- Searching for dependencies of gz-sensors8-magnetometer
+[3.799s] -- Searching for <gz-sensors8> component [navsat]
+[3.800s] -- Looking for gz-sensors8-navsat -- found version 8.2.2
+[3.801s] -- Searching for dependencies of gz-sensors8-navsat
+[3.802s] -- Searching for <gz-sensors8> component [dvl]
+[3.803s] -- Looking for gz-sensors8-dvl -- found version 8.2.2
+[3.803s] -- Searching for dependencies of gz-sensors8-dvl
+[3.804s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.804s] -- Searching for dependencies of gz-sensors8
+[3.840s] -- Looking for gz-math7 -- found version 7.5.2
+[3.840s] -- Looking for gz-common5 -- found version 5.8.0
+[3.842s] -- Looking for gz-transport13 -- found version 13.5.0
+[3.842s] -- Looking for gz-rendering8 -- found version 8.2.3
+[3.842s] -- Looking for gz-msgs10 -- found version 10.3.2
+[3.843s] -- Looking for sdformat14 -- found version 14.9.0
+[3.844s] -- Searching for <gz-sensors8> component [rendering]
+[3.844s] -- Looking for gz-sensors8-rendering -- found version 8.2.2
+[3.844s] -- Searching for dependencies of gz-sensors8-rendering
+[3.848s] -- Searching for <gz-sensors8> component [rendering]
+[3.848s] -- Searching for <gz-sensors8> component [lidar]
+[3.850s] -- Looking for gz-sensors8-lidar -- found version 8.2.2
+[3.850s] -- Searching for dependencies of gz-sensors8-lidar
+[3.851s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.851s] -- Searching for <gz-sensors8> component [gpu_lidar]
+[3.852s] -- Looking for gz-sensors8-gpu_lidar -- found version 8.2.2
+[3.852s] -- Searching for dependencies of gz-sensors8-gpu_lidar
+[3.853s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.855s] -- Searching for <gz-sensors8> component [camera]
+[3.856s] -- Looking for gz-sensors8-camera -- found version 8.2.2
+[3.856s] -- Searching for dependencies of gz-sensors8-camera
+[3.857s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.858s] -- Searching for <gz-sensors8> component [boundingbox_camera]
+[3.861s] -- Looking for gz-sensors8-boundingbox_camera -- found version 8.2.2
+[3.861s] -- Searching for dependencies of gz-sensors8-boundingbox_camera
+[3.861s] -- Searching for <gz-sensors8> component [segmentation_camera]
+[3.862s] -- Looking for gz-sensors8-segmentation_camera -- found version 8.2.2
+[3.862s] -- Searching for dependencies of gz-sensors8-segmentation_camera
+[3.864s] -- Searching for <gz-sensors8> component [depth_camera]
+[3.864s] -- Looking for gz-sensors8-depth_camera -- found version 8.2.2
+[3.865s] -- Searching for dependencies of gz-sensors8-depth_camera
+[3.865s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.866s] -- Searching for <gz-sensors8> component [rgbd_camera]
+[3.867s] -- Looking for gz-sensors8-rgbd_camera -- found version 8.2.2
+[3.867s] -- Searching for dependencies of gz-sensors8-rgbd_camera
+[3.868s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.869s] -- Searching for <gz-sensors8> component [thermal_camera]
+[3.870s] -- Looking for gz-sensors8-thermal_camera -- found version 8.2.2
+[3.870s] -- Searching for dependencies of gz-sensors8-thermal_camera
+[3.871s] -- Looking for gz-sensors8 -- found version 8.2.2
+[3.872s] -- Searching for <gz-sensors8> component [wide_angle_camera]
+[3.872s] -- Looking for gz-sensors8-wide_angle_camera -- found version 8.2.2
+[3.873s] -- Searching for dependencies of gz-sensors8-wide_angle_camera
+[3.874s] -- Looking for gz-rendering8 -- found version 8.2.3
+[3.875s] -- Looking for gz-math7 -- found version 7.5.2
+[3.875s] -- Looking for gz-utils2 -- found version 2.2.1
+[3.908s] [31mCMake Error at CMakeLists.txt:23 (find_package):
+[3.908s]   By not providing "Findgz-ros2-control.cmake" in CMAKE_MODULE_PATH this
+[3.909s]   project has asked CMake to find a package configuration file provided by
+[3.909s]   "gz-ros2-control", but CMake did not find one.
+[3.909s] 
+[3.909s]   Could not find a package configuration file provided by "gz-ros2-control"
+[3.909s]   with any of the following names:
+[3.909s] 
+[3.909s]     gz-ros2-controlConfig.cmake
+[3.909s]     gz-ros2-control-config.cmake
+[3.909s] 
+[3.909s]   Add the installation prefix of "gz-ros2-control" to CMAKE_PREFIX_PATH or
+[3.909s]   set "gz-ros2-control_DIR" to a directory containing one of the above files.
+[3.909s]   If "gz-ros2-control" provides a separate development package or SDK, be
+[3.909s]   sure it has been installed.
+[3.909s] 
+[3.909s] [0m
+[3.910s] -- Configuring incomplete, errors occurred!
+[3.920s] Invoked command in '/home/arik/ros2_ws/build/ros2_livox_simulation' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/nav_test:/home/arik/ros2_ws/install/lerobot_ros2:/home/arik/ros2_ws/install/joystick_udp:/home/arik/ros2_ws/install/camera_stream_ros2:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy CONDA_PROMPT_MODIFIER=(base) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/miniforge3/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation

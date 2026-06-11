@@ -1,0 +1,4 @@
+-- Found CUDA: /usr/local/cuda (found suitable version "13.0", minimum required is "13") 
+-- Found CUDA: /usr/local/cuda (found version "13.0") 
+-- Found ament_cmake_auto: 2.5.5 (/opt/ros/jazzy/share/ament_cmake_auto/cmake)
+-- Configuring incomplete, errors occurred!

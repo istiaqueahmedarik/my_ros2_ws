@@ -1,0 +1,55 @@
+[3.190s] Invoking command in '/home/arik/ros2_ws/build/ros2_livox_simulation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation
+[3.701s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[3.701s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[3.701s]   CMake.
+[3.702s] 
+[3.702s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[3.702s]   to tell CMake that the project requires at least <min> but has been updated
+[3.702s]   to work with policies introduced by <max> or earlier.
+[3.703s] 
+[3.703s] [0m
+[4.151s] -- The C compiler identification is GNU 13.3.0
+[4.769s] -- The CXX compiler identification is GNU 13.3.0
+[4.828s] -- Detecting C compiler ABI info
+[5.076s] -- Detecting C compiler ABI info - done
+[5.170s] -- Check for working C compiler: /usr/bin/cc - skipped
+[5.176s] -- Detecting C compile features
+[5.179s] -- Detecting C compile features - done
+[5.262s] -- Detecting CXX compiler ABI info
+[5.733s] -- Detecting CXX compiler ABI info - done
+[5.864s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.865s] -- Detecting CXX compile features
+[5.868s] -- Detecting CXX compile features - done
+[5.953s] -- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[7.559s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter
+[7.958s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[8.226s] -- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)
+[8.504s] -- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[8.592s] -- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[8.697s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.858s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.354s] -- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[9.375s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[9.849s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")
+[9.955s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13")
+[10.074s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.371s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[10.439s] [31mCMake Error at CMakeLists.txt:22 (find_package):
+[10.440s]   By not providing "Findgazebo_dev.cmake" in CMAKE_MODULE_PATH this project
+[10.440s]   has asked CMake to find a package configuration file provided by
+[10.440s]   "gazebo_dev", but CMake did not find one.
+[10.440s] 
+[10.441s]   Could not find a package configuration file provided by "gazebo_dev" with
+[10.441s]   any of the following names:
+[10.441s] 
+[10.441s]     gazebo_devConfig.cmake
+[10.442s]     gazebo_dev-config.cmake
+[10.442s] 
+[10.442s]   Add the installation prefix of "gazebo_dev" to CMAKE_PREFIX_PATH or set
+[10.442s]   "gazebo_dev_DIR" to a directory containing one of the above files.  If
+[10.443s]   "gazebo_dev" provides a separate development package or SDK, be sure it has
+[10.443s]   been installed.
+[10.443s] 
+[10.444s] [0m
+[10.444s] -- Configuring incomplete, errors occurred!
+[10.460s] Invoked command in '/home/arik/ros2_ws/build/ros2_livox_simulation' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/arik/ros2_ws/install/autonomous_control:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /home/arik/.local/bin/cmake /home/arik/ros2_ws/src/livox_laser_simulation_ros2 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/arik/ros2_ws/install/ros2_livox_simulation
